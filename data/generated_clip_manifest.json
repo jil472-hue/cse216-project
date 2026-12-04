@@ -1,0 +1,482 @@
+[
+  {
+    "id": "natural_v6_288_train_054_read_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_054_read_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "read_cs",
+    "audio_sha256": "90e148e5444f4312a53a2dd7e016b198f3d4e47ac1fc7a555070bbd716da0386",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_054_read_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_054_read_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "read_en",
+    "audio_sha256": "aa3c3148f57e287575dffe8ae643529d5a4d26d669e33dd6ab00a1b8233969d0",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_054_respond_zh_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "38536214bd4da5e8640d54643a4d1beefaa34820329352aaaa3b6212b1b2afac",
+    "target_start_s": 9.02,
+    "target_end_s": 15.02
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_054_respond_zh_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "respond_zh_en",
+    "audio_sha256": "ff53d915a25105dc8534f7c07f87ddbb04042a5bfd3a152fcee3bafbedd12997",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_158_read_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_158_read_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "read_cs",
+    "audio_sha256": "53104e5bf46075cdced696df332168f24e1a195bda5b5c364232b24eb92ed16d",
+    "target_start_s": 9.52,
+    "target_end_s": 15.52
+  },
+  {
+    "id": "natural_v6_288_train_158_read_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_158_read_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "read_en",
+    "audio_sha256": "a7575871cbbd170dc345a8829d5db30eee7143baa4f9074d24496073c0011b32",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_158_respond_zh_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "198b8189dd9b47337e557d62979a81c79f7d3ae2133ce2b50930e9cc10b733e2",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_158_respond_zh_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "respond_zh_en",
+    "audio_sha256": "092910cae35a8ef6f51e134936df18406dde9c6f4c825d5d6a2efee2ec5a6a69",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_246_read_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_246_read_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "read_cs",
+    "audio_sha256": "582fafe71e92fe73349da89ef0af4b0bee7402cc2c25b7ffbf4c122255c09525",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_246_read_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_246_read_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "read_en",
+    "audio_sha256": "e8c00bd2720727b97c953f71217799067c3e86e3b2eea43c8065c07266354837",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_246_respond_zh_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "736a20c56565477fe8bda4e8f91a104476a2c55e6fb50c93752a03e1e3d1d2b3",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_246_respond_zh_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "respond_zh_en",
+    "audio_sha256": "107279d390791159adbcd2c17959aef989cf37da21fd95c0cff1565577f347ed",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_266_read_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_266_read_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "read_cs",
+    "audio_sha256": "d3debbc4fcf08acb0a9091a6e6de7851f3daa87861545c31e322c3534189bff6",
+    "target_start_s": 9.52,
+    "target_end_s": 15.52
+  },
+  {
+    "id": "natural_v6_288_train_266_read_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_266_read_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "read_en",
+    "audio_sha256": "a06dd2fae87e96153b80bf3a109da04d970e4dd505f724c01448628e3e3f657f",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_cs__baseline_reuse",
+    "source_id": "natural_v6_288_train_266_respond_zh_cs",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "01a315faec052aa381a34187cdd872821b98ab0fecd2a1462e2e018ef721ca75",
+    "target_start_s": 8.52,
+    "target_end_s": 14.52
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_en__baseline_reuse",
+    "source_id": "natural_v6_288_train_266_respond_zh_en",
+    "mode": "baseline_reuse",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "respond_zh_en",
+    "audio_sha256": "153739b22e9a213386c9d2872169f69db476892eb6018a6c9ac3f1fe35918b5d",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_054_read_cs__fixed005",
+    "source_id": "natural_v6_288_train_054_read_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "read_cs",
+    "audio_sha256": "5ffa902ffeffca0452be40809cb12012e54103b481189eaed75a35530719ffb8",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_054_read_en__fixed005",
+    "source_id": "natural_v6_288_train_054_read_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "read_en",
+    "audio_sha256": "5c5c50a7181ac913874e0b797888f6a77102997f1cb393d2f4ddc860e86a0789",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_cs__fixed005",
+    "source_id": "natural_v6_288_train_054_respond_zh_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "a91e953d26bedfbdc50fe0bf95d2bacfbcb6bbdfa65f53f0c4d189bf8a156063",
+    "target_start_s": 9.02,
+    "target_end_s": 15.02
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_en__fixed005",
+    "source_id": "natural_v6_288_train_054_respond_zh_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "respond_zh_en",
+    "audio_sha256": "8d3ef6653d0388957c17fc62d70763fdcfe867d1e8c9092e6bfbc00058154e52",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_158_read_cs__fixed005",
+    "source_id": "natural_v6_288_train_158_read_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "read_cs",
+    "audio_sha256": "47d9b3bd3b8786ebab4f03afb0870a016ebc83303271bf40e2378dc0b6311720",
+    "target_start_s": 9.52,
+    "target_end_s": 15.52
+  },
+  {
+    "id": "natural_v6_288_train_158_read_en__fixed005",
+    "source_id": "natural_v6_288_train_158_read_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "read_en",
+    "audio_sha256": "eeae46fa63522f25bba21952e03b4e5e402aa0528d36b38dcf514663cd1d93ec",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_cs__fixed005",
+    "source_id": "natural_v6_288_train_158_respond_zh_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "1205dfccf58903d9a1c3fc138e947eb999be8509b87e491c09543f87b7367a39",
+    "target_start_s": 17.02,
+    "target_end_s": 23.02
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_en__fixed005",
+    "source_id": "natural_v6_288_train_158_respond_zh_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "respond_zh_en",
+    "audio_sha256": "499e1b0bcc85e562d79b2f394981a9c1ba3606ab1e581399bd0a3dd66a6fa619",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_246_read_cs__fixed005",
+    "source_id": "natural_v6_288_train_246_read_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "read_cs",
+    "audio_sha256": "28fc50825bef775711f28d28d4f76a18e4a376d296951004b8ce0f276ccb8e71",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_246_read_en__fixed005",
+    "source_id": "natural_v6_288_train_246_read_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "read_en",
+    "audio_sha256": "aea040f05ee3ad319b1faf974d5006275c8118d1c72680b7c8ccc0d7d7b398d4",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_cs__fixed005",
+    "source_id": "natural_v6_288_train_246_respond_zh_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "a2737431444a82043245a86d3921e1b3027cf839e1edb862cba88f33cb5984a1",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_en__fixed005",
+    "source_id": "natural_v6_288_train_246_respond_zh_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "respond_zh_en",
+    "audio_sha256": "7cb6c59f2d88f21bd7627df46a367633eb44c9515464513e2f2041e0cfe96dbf",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_266_read_cs__fixed005",
+    "source_id": "natural_v6_288_train_266_read_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "read_cs",
+    "audio_sha256": "3dd9bce85014b3f4e0e1d735456dbfd0c10c66e37c71a7a5f99e6034a0ae93aa",
+    "target_start_s": 9.52,
+    "target_end_s": 15.52
+  },
+  {
+    "id": "natural_v6_288_train_266_read_en__fixed005",
+    "source_id": "natural_v6_288_train_266_read_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "read_en",
+    "audio_sha256": "c118535b8023685211674ac828532fe141c3c6257827f873409d1e73ba8a062c",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_cs__fixed005",
+    "source_id": "natural_v6_288_train_266_respond_zh_cs",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "cda94e584ce54e1dcf5a0ee64badc1891241db386bd577428855dabe87f781f2",
+    "target_start_s": 8.52,
+    "target_end_s": 14.52
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_en__fixed005",
+    "source_id": "natural_v6_288_train_266_respond_zh_en",
+    "mode": "fixed005",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "respond_zh_en",
+    "audio_sha256": "60ee1f011ed7812e71e2bdc8c677386a8b97a72bd9efec3c8fd93b18b900a3b0",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_054_read_cs__affine",
+    "source_id": "natural_v6_288_train_054_read_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "read_cs",
+    "audio_sha256": "46018fc7406120aa62d28ed98c4cc3062d26519e1cf6ad8f7a2459bc958a49b5",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_054_read_en__affine",
+    "source_id": "natural_v6_288_train_054_read_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "read_en",
+    "audio_sha256": "35e78e00cc31670715ab6eb7e27d05293df889e23e77cfdac2a2a0ae268a08e3",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_cs__affine",
+    "source_id": "natural_v6_288_train_054_respond_zh_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "1ddc30ed13a4aab0773a93295555a10a67b52c8ed7c1ab601c24dbe870c438b3",
+    "target_start_s": 9.02,
+    "target_end_s": 15.02
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_en__affine",
+    "source_id": "natural_v6_288_train_054_respond_zh_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_054",
+    "condition": "respond_zh_en",
+    "audio_sha256": "6b799823dadae01835f0cc0a6c12bf5aac59bc5bd826b0b3ba6da94845aebb5b",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_158_read_cs__affine",
+    "source_id": "natural_v6_288_train_158_read_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "read_cs",
+    "audio_sha256": "37e255a3a89dccd26635073596b70eb5947062881d01695876d1a9928ef4f994",
+    "target_start_s": 9.52,
+    "target_end_s": 15.52
+  },
+  {
+    "id": "natural_v6_288_train_158_read_en__affine",
+    "source_id": "natural_v6_288_train_158_read_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "read_en",
+    "audio_sha256": "c718a5e5ce5beaefa195a52398f3aaeca84d6a8e38eba5d8ff825170c43cdbc0",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_cs__affine",
+    "source_id": "natural_v6_288_train_158_respond_zh_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "bca4b65088159bd0573bd12365720c4644741397318dce79f306175df504adb9",
+    "target_start_s": 17.52,
+    "target_end_s": 23.52
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_en__affine",
+    "source_id": "natural_v6_288_train_158_respond_zh_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_158",
+    "condition": "respond_zh_en",
+    "audio_sha256": "c489e24ccd516ff5d222d24488047032a3144b1f9708f599773d7e0ab3643bc5",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_246_read_cs__affine",
+    "source_id": "natural_v6_288_train_246_read_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "read_cs",
+    "audio_sha256": "42fe1fee7645cb24fc3e413aedd5030bea659ccfda64606085036573db1db260",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_246_read_en__affine",
+    "source_id": "natural_v6_288_train_246_read_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "read_en",
+    "audio_sha256": "6785ac68eb89281d8499785fac57270c07c60b149f4d10cb588aa4134c4d826a",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_cs__affine",
+    "source_id": "natural_v6_288_train_246_respond_zh_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "0400cdc683c29bd7ed12453f94c63f22f26ad2c5c78473fbd3eed2a28da7b91d",
+    "target_start_s": 10.02,
+    "target_end_s": 16.02
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_en__affine",
+    "source_id": "natural_v6_288_train_246_respond_zh_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_246",
+    "condition": "respond_zh_en",
+    "audio_sha256": "67e46e4779081a2c6297f8a940b4a183d5b9b6d2db893909f2959328a0218258",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_266_read_cs__affine",
+    "source_id": "natural_v6_288_train_266_read_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "read_cs",
+    "audio_sha256": "7e84e6b6de585f7b9d9782dff4a7c67f097231cbe2fd43f74f772259bbb7c984",
+    "target_start_s": 9.52,
+    "target_end_s": 15.52
+  },
+  {
+    "id": "natural_v6_288_train_266_read_en__affine",
+    "source_id": "natural_v6_288_train_266_read_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "read_en",
+    "audio_sha256": "883570fb62210879aeae1722e406f60dc91cda800665d29406e072083f5670b1",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_cs__affine",
+    "source_id": "natural_v6_288_train_266_respond_zh_cs",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "respond_zh_cs",
+    "audio_sha256": "2a7898eb6e9c6fc0242048d36d7a038866df869d14e064b764c9122705304d92",
+    "target_start_s": 8.52,
+    "target_end_s": 14.52
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_en__affine",
+    "source_id": "natural_v6_288_train_266_respond_zh_en",
+    "mode": "affine",
+    "content_group": "natural_v6_288_train_266",
+    "condition": "respond_zh_en",
+    "audio_sha256": "ff2cac6feb9bcc072ed61b0e377f2b59e9d6a7c40f61efde589dddc1fc4d2803",
+    "target_start_s": 2.52,
+    "target_end_s": 8.52
+  }
+]

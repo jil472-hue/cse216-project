@@ -1,0 +1,10 @@
+# Install PyTorch/torchaudio matching the runner's CUDA BEFORE this file.
+numpy==2.2.6
+scipy==1.15.3
+soundfile==0.13.1
+librosa==0.11.0
+transformers==4.57.3
+huggingface_hub==0.36.0
+safetensors==0.6.2
+loralib==0.1.2
+sherpa-onnx==1.12.26

@@ -1,0 +1,63 @@
+{
+  "job": "1673617",
+  "human": {
+    "rating_rows": 120,
+    "unique_clips": 60,
+    "methods": {
+      "original": {
+        "n": 40,
+        "mean_accent": 2.45,
+        "mean_naturalness": 5.35
+      },
+      "fixed": {
+        "n": 40,
+        "mean_accent": 2.325,
+        "mean_naturalness": 5.6
+      },
+      "linear": {
+        "n": 40,
+        "mean_accent": 2.275,
+        "mean_naturalness": 5.35
+      }
+    },
+    "spearman_mean_human_vs_accentcl": 0.1280975044085044,
+    "between_listener_accent_spearman": 0.06884236405693436
+  },
+  "clip_rank_agreement": {
+    "ylacombe": {
+      "n": 48,
+      "spearman": 0.18823273990447242
+    },
+    "vox_wavlm": {
+      "n": 48,
+      "spearman": 0.08662613981762918
+    },
+    "dima": {
+      "n": 48,
+      "spearman": -0.29646113764654797
+    }
+  },
+  "paired_order_agreement": {
+    "original_content_matched": {
+      "planned": 512,
+      "all4_available": 500,
+      "missing": 12,
+      "same_direction_with_accentcl": {
+        "ylacombe": 322,
+        "vox_wavlm": 336,
+        "dima": 277
+      }
+    },
+    "frozen_validation16": {
+      "planned": 48,
+      "all4_available": 48,
+      "missing": 0,
+      "same_direction_with_accentcl": {
+        "ylacombe": 23,
+        "vox_wavlm": 32,
+        "dima": 16
+      }
+    }
+  },
+  "limitation": "Descriptive agreement is not accuracy. Paired comparisons share content; no independence or causal claim."
+}

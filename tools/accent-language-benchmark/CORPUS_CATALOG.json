@@ -1,0 +1,40 @@
+{
+  "source_inventory_sha256": "56bb94c70bbfaee58f0dabc979a13e0af42ac6ac32754676da2028834405b851",
+  "scope": "source metadata counts, not completed model responses",
+  "ASCEND": {
+    "by_split": {
+      "train": {
+        "zh": 4799,
+        "mixed": 2739,
+        "en": 2331
+      },
+      "validation": {
+        "zh": 655,
+        "en": 262,
+        "mixed": 213
+      },
+      "test": {
+        "zh": 685,
+        "en": 257,
+        "mixed": 373
+      }
+    },
+    "adjacent_candidates_by_direction": {
+      "zh->en": 667,
+      "en->zh": 737
+    },
+    "boundary_labels_verified": false
+  },
+  "EMIME_controlled_manifest": {
+    "input_zh_output_fixed_en": 2048,
+    "input_en_output_fixed_en": 2048,
+    "split_counts": {
+      "train": 2304,
+      "val": 64,
+      "test": 64,
+      "unused_crossed": 1664
+    },
+    "completed_rollout_count_claimed": false
+  },
+  "test_sealed": true
+}

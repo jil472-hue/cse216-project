@@ -1,0 +1,17 @@
+{
+  "human_data": "Numeric rows derived from archived two-listener analysis; P01/P02 pseudonyms. Free-text and content-problem text omitted.",
+  "detector_data": "Existing score outputs only; no new scoring and no model training. Waveform hashes retained.",
+  "pairwise_data": "All archived pair rows and missingness retained; scopes must not be pooled as independent trials.",
+  "not_included": [
+    "human audio",
+    "generated audio",
+    "model weights",
+    "authentication material",
+    "private RPC traces",
+    "participant free text"
+  ],
+  "intended_repository": "jil472-hue/cse216-project",
+  "display_title": "CSE216 Project",
+  "upload_status": "user approved GitHub upload",
+  "default_visibility": "private; match existing research repositories"
+}

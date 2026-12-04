@@ -1,0 +1,32 @@
+{
+  "tts": {
+    "vits_zh": {
+      "name": "Icefall VITS AISHELL-3", "training_language": "zh", "supported_languages": ["zh"],
+      "dataset": "AISHELL-3 Mandarin", "speakers": 174,
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-icefall-zh-aishell3.tar.bz2",
+      "archive_sha256": "ab468db3a3308cdd861495e0db2f25d79418a0c00639f74944c7cdf5dd8c6ec1",
+      "directory": "vits-icefall-zh-aishell3", "onnx": "model.onnx",
+      "rules": ["phone.fst", "date.fst", "number.fst"]
+    },
+    "vits_en": {
+      "name": "Original VITS LJSpeech", "training_language": "en", "supported_languages": ["en"],
+      "dataset": "LJSpeech English", "speakers": 1,
+      "url": "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/vits-ljs.tar.bz2",
+      "archive_sha256": "78f7df445fcd42d1dd6df2c78c66c2c2fee8b7abecc6ae255a5950097a6558bc",
+      "directory": "vits-ljs", "onnx": "vits-ljs.onnx", "rules": []
+    }
+  },
+  "code": {
+    "accentcl": {"url": "https://github.com/PSI-TAMU/AccentCL.git", "commit": "a37811a5b772b1056cd90d44666585e35aedd657"},
+    "vox": {"url": "https://github.com/tiantiaf0627/vox-profile-release.git", "commit": "f4c9de5992c46362e0e7f027c9bff51e1c6ac8a2"}
+  },
+  "hf": {
+    "mms": {"repo": "ylacombe/accent-classifier", "revision": "7b85b2fc9d98aa8fba70b26e8b3338bcb9ba7d6a", "target_label": "Chinese"},
+    "mms_frontend": {"repo": "facebook/mms-lid-4017", "revision": "6adb04d61a52e5989b0e65f0d59d4755d81a94e3", "metadata_only": true},
+    "vox": {"repo": "tiantiaf/wavlm-large-narrow-accent", "revision": "5829f58b2234899aac96f55333a04275db4a1982", "target_label": "East Asia"},
+    "wavlm": {"repo": "microsoft/wavlm-large", "revision": "c1423ed94bb01d80a3f5ce5bc39f6026a0f4828c"},
+    "accentcl": {"repo": "Morris88826/accentcl", "filename": "accentcl_spanish_chinese.pt", "checkpoint_sha256": "f4db857f696323d8a6c71073fff734c81dee33267a393b50c795f12ca9f86c93"},
+    "whisper": {"repo": "openai/whisper-large-v3"}
+  },
+  "vox_labels": ["East Asia", "English", "Germanic", "Irish", "North America", "Northern Irish", "Oceania", "Other", "Romance", "Scottish", "Semitic", "Slavic", "South African", "Southeast Asia", "South Asia", "Welsh"]
+}

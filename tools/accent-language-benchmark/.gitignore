@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+assets*/
+data/
+runs/
+results/
+*.wav
+*.mp3
+*.onnx
+*.pt
+*.pth
+*.safetensors
+*.tar*
+*.zip

@@ -1,0 +1,54 @@
+{
+  "ylacombe": {
+    "repo": "ylacombe/accent-classifier",
+    "revision": "7b85b2fc9d98aa8fba70b26e8b3338bcb9ba7d6a",
+    "target_label": "Chinese",
+    "native_labels": [
+      "American",
+      "Canadian"
+    ],
+    "frontend_repo": "facebook/mms-lid-4017",
+    "frontend_revision": "6adb04d61a52e5989b0e65f0d59d4755d81a94e3"
+  },
+  "vox_wavlm": {
+    "repo": "tiantiaf/wavlm-large-narrow-accent",
+    "revision": "5829f58b2234899aac96f55333a04275db4a1982",
+    "target_label": "East Asia",
+    "native_labels": [
+      "North America"
+    ],
+    "labels": [
+      "East Asia",
+      "English",
+      "Germanic",
+      "Irish",
+      "North America",
+      "Northern Irish",
+      "Oceania",
+      "Other",
+      "Romance",
+      "Scottish",
+      "Semitic",
+      "Slavic",
+      "South African",
+      "Southeast Asia",
+      "South Asia",
+      "Welsh"
+    ]
+  },
+  "dima": {
+    "repo": "dima806/multiple_accent_classification",
+    "revision": "1b4ba8ee14c6a3e55f31412214707490ccbd7a4e",
+    "target_label": "mandarin",
+    "native_labels": [
+      "english"
+    ],
+    "diagnostic_only": true,
+    "frontend_repo": "facebook/wav2vec2-base-960h",
+    "frontend_revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156"
+  },
+  "wavlm_base": {
+    "repo": "microsoft/wavlm-large",
+    "revision": "c1423ed94bb01d80a3f5ce5bc39f6026a0f4828c"
+  }
+}

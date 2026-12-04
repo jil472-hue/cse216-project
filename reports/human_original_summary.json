@@ -1,0 +1,74 @@
+{
+  "job": "1645361",
+  "participants": 2,
+  "unique_clips": 60,
+  "matched_triplets": 20,
+  "content_groups": 12,
+  "rating_rows": 120,
+  "methods": {
+    "original": {
+      "n": 40,
+      "mean_accent": 2.45,
+      "mean_naturalness": 5.35
+    },
+    "fixed": {
+      "n": 40,
+      "mean_accent": 2.325,
+      "mean_naturalness": 5.6
+    },
+    "linear": {
+      "n": 40,
+      "mean_accent": 2.275,
+      "mean_naturalness": 5.35
+    }
+  },
+  "paired": {
+    "linear_vs_original_accent": {
+      "ratings": 40,
+      "a_better": 16,
+      "tied": 14,
+      "a_worse": 10,
+      "mean_a_minus_b": -0.175
+    },
+    "linear_vs_original_naturalness": {
+      "ratings": 40,
+      "a_better": 14,
+      "tied": 13,
+      "a_worse": 13,
+      "mean_a_minus_b": 0
+    },
+    "fixed_vs_original_accent": {
+      "ratings": 40,
+      "a_better": 18,
+      "tied": 10,
+      "a_worse": 12,
+      "mean_a_minus_b": -0.125
+    },
+    "fixed_vs_original_naturalness": {
+      "ratings": 40,
+      "a_better": 18,
+      "tied": 14,
+      "a_worse": 8,
+      "mean_a_minus_b": 0.25
+    },
+    "linear_vs_fixed_accent": {
+      "ratings": 40,
+      "a_better": 15,
+      "tied": 15,
+      "a_worse": 10,
+      "mean_a_minus_b": -0.05
+    },
+    "linear_vs_fixed_naturalness": {
+      "ratings": 40,
+      "a_better": 7,
+      "tied": 19,
+      "a_worse": 14,
+      "mean_a_minus_b": -0.25
+    }
+  },
+  "spearman_mean_human_vs_accentcl": 0.1280975044085044,
+  "between_listener_spearman": {
+    "accent": 0.06884236405693436,
+    "naturalness": -0.3457053012320378
+  }
+}

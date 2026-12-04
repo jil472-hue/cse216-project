@@ -1,0 +1,722 @@
+[
+  {
+    "id": "natural_v6_288_train_054_read_cs__baseline_reuse",
+    "audio_sha256": "90e148e5444f4312a53a2dd7e016b198f3d4e47ac1fc7a555070bbd716da0386",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.6408183574676514,
+      "british_isles": 0.04992591217160225,
+      "australasian": 0.012200641445815563,
+      "south_asian": 0.020582064986228943,
+      "southeast_asian": 0.09889240562915802,
+      "spanish": 0.10042125731706619,
+      "chinese": 0.07715942710638046
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_read_en__baseline_reuse",
+    "audio_sha256": "aa3c3148f57e287575dffe8ae643529d5a4d26d669e33dd6ab00a1b8233969d0",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.49919378757476807,
+      "british_isles": 0.05258546397089958,
+      "australasian": 0.019730936735868454,
+      "south_asian": 0.07137420773506165,
+      "southeast_asian": 0.11854522675275803,
+      "spanish": 0.13780111074447632,
+      "chinese": 0.1007692962884903
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_cs__baseline_reuse",
+    "audio_sha256": "38536214bd4da5e8640d54643a4d1beefaa34820329352aaaa3b6212b1b2afac",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5941492915153503,
+      "british_isles": 0.05732188746333122,
+      "australasian": 0.016852853819727898,
+      "south_asian": 0.02698817104101181,
+      "southeast_asian": 0.10139968246221542,
+      "spanish": 0.11118990927934647,
+      "chinese": 0.09209825098514557
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_en__baseline_reuse",
+    "audio_sha256": "ff53d915a25105dc8534f7c07f87ddbb04042a5bfd3a152fcee3bafbedd12997",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.7418932914733887,
+      "british_isles": 0.049804698675870895,
+      "australasian": 0.019703075289726257,
+      "south_asian": 0.016886290162801743,
+      "southeast_asian": 0.03527851402759552,
+      "spanish": 0.08049336075782776,
+      "chinese": 0.055940765887498856
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_read_cs__baseline_reuse",
+    "audio_sha256": "53104e5bf46075cdced696df332168f24e1a195bda5b5c364232b24eb92ed16d",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.510764479637146,
+      "british_isles": 0.09928342700004578,
+      "australasian": 0.042656734585762024,
+      "south_asian": 0.045262232422828674,
+      "southeast_asian": 0.046465203166007996,
+      "spanish": 0.11924827843904495,
+      "chinese": 0.13631965219974518
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_read_en__baseline_reuse",
+    "audio_sha256": "a7575871cbbd170dc345a8829d5db30eee7143baa4f9074d24496073c0011b32",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.34430602192878723,
+      "british_isles": 0.15486080944538116,
+      "australasian": 0.16069576144218445,
+      "south_asian": 0.1001386046409607,
+      "southeast_asian": 0.01620703749358654,
+      "spanish": 0.12319709360599518,
+      "chinese": 0.10059467703104019
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_cs__baseline_reuse",
+    "audio_sha256": "198b8189dd9b47337e557d62979a81c79f7d3ae2133ce2b50930e9cc10b733e2",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.3144921362400055,
+      "british_isles": 0.14063875377178192,
+      "australasian": 0.08527180552482605,
+      "south_asian": 0.10753926634788513,
+      "southeast_asian": 0.04252393916249275,
+      "spanish": 0.1368979960680008,
+      "chinese": 0.17263613641262054
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_en__baseline_reuse",
+    "audio_sha256": "092910cae35a8ef6f51e134936df18406dde9c6f4c825d5d6a2efee2ec5a6a69",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5474088191986084,
+      "british_isles": 0.11249877512454987,
+      "australasian": 0.11202144622802734,
+      "south_asian": 0.0553947351872921,
+      "southeast_asian": 0.007784563582390547,
+      "spanish": 0.09190299361944199,
+      "chinese": 0.07298869639635086
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_read_cs__baseline_reuse",
+    "audio_sha256": "582fafe71e92fe73349da89ef0af4b0bee7402cc2c25b7ffbf4c122255c09525",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.2455706000328064,
+      "british_isles": 0.05064382776618004,
+      "australasian": 0.07538117468357086,
+      "south_asian": 0.100012868642807,
+      "southeast_asian": 0.19753219187259674,
+      "spanish": 0.17680513858795166,
+      "chinese": 0.15405425429344177
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_read_en__baseline_reuse",
+    "audio_sha256": "e8c00bd2720727b97c953f71217799067c3e86e3b2eea43c8065c07266354837",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.6492207646369934,
+      "british_isles": 0.07088296860456467,
+      "australasian": 0.046065714210271835,
+      "south_asian": 0.020785925909876823,
+      "southeast_asian": 0.03944847360253334,
+      "spanish": 0.10203731060028076,
+      "chinese": 0.0715588852763176
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_cs__baseline_reuse",
+    "audio_sha256": "736a20c56565477fe8bda4e8f91a104476a2c55e6fb50c93752a03e1e3d1d2b3",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5274406671524048,
+      "british_isles": 0.059673503041267395,
+      "australasian": 0.03592676669359207,
+      "south_asian": 0.04805527999997139,
+      "southeast_asian": 0.09502808749675751,
+      "spanish": 0.1345887929201126,
+      "chinese": 0.09928694367408752
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_en__baseline_reuse",
+    "audio_sha256": "107279d390791159adbcd2c17959aef989cf37da21fd95c0cff1565577f347ed",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5447857975959778,
+      "british_isles": 0.08509930223226547,
+      "australasian": 0.04446163401007652,
+      "south_asian": 0.03359226509928703,
+      "southeast_asian": 0.07564914226531982,
+      "spanish": 0.12346142530441284,
+      "chinese": 0.09295051544904709
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_read_cs__baseline_reuse",
+    "audio_sha256": "d3debbc4fcf08acb0a9091a6e6de7851f3daa87861545c31e322c3534189bff6",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.22247925400733948,
+      "british_isles": 0.14387662708759308,
+      "australasian": 0.15685442090034485,
+      "south_asian": 0.14847958087921143,
+      "southeast_asian": 0.05200280249118805,
+      "spanish": 0.1394157111644745,
+      "chinese": 0.13689164817333221
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_read_en__baseline_reuse",
+    "audio_sha256": "a06dd2fae87e96153b80bf3a109da04d970e4dd505f724c01448628e3e3f657f",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5235509872436523,
+      "british_isles": 0.11773714423179626,
+      "australasian": 0.09965792298316956,
+      "south_asian": 0.045892033725976944,
+      "southeast_asian": 0.020481999963521957,
+      "spanish": 0.10626954585313797,
+      "chinese": 0.08641048520803452
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_cs__baseline_reuse",
+    "audio_sha256": "01a315faec052aa381a34187cdd872821b98ab0fecd2a1462e2e018ef721ca75",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.3987905979156494,
+      "british_isles": 0.11510922014713287,
+      "australasian": 0.08983954042196274,
+      "south_asian": 0.060288168489933014,
+      "southeast_asian": 0.07733164727687836,
+      "spanish": 0.13927888870239258,
+      "chinese": 0.11936191469430923
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_en__baseline_reuse",
+    "audio_sha256": "153739b22e9a213386c9d2872169f69db476892eb6018a6c9ac3f1fe35918b5d",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.42618528008461,
+      "british_isles": 0.1336282640695572,
+      "australasian": 0.10931802541017532,
+      "south_asian": 0.06962573528289795,
+      "southeast_asian": 0.030475467443466187,
+      "spanish": 0.12132692337036133,
+      "chinese": 0.10944036394357681
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_read_cs__fixed005",
+    "audio_sha256": "5ffa902ffeffca0452be40809cb12012e54103b481189eaed75a35530719ffb8",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.7627401947975159,
+      "british_isles": 0.03638850152492523,
+      "australasian": 0.014676535502076149,
+      "south_asian": 0.013267075642943382,
+      "southeast_asian": 0.04548164829611778,
+      "spanish": 0.07165886461734772,
+      "chinese": 0.05578715354204178
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_read_en__fixed005",
+    "audio_sha256": "5c5c50a7181ac913874e0b797888f6a77102997f1cb393d2f4ddc860e86a0789",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.8237950801849365,
+      "british_isles": 0.039710573852062225,
+      "australasian": 0.01673995517194271,
+      "south_asian": 0.009109409525990486,
+      "southeast_asian": 0.015445073135197163,
+      "spanish": 0.057031918317079544,
+      "chinese": 0.0381680391728878
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_cs__fixed005",
+    "audio_sha256": "a91e953d26bedfbdc50fe0bf95d2bacfbcb6bbdfa65f53f0c4d189bf8a156063",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.6848375201225281,
+      "british_isles": 0.053481340408325195,
+      "australasian": 0.023634275421500206,
+      "south_asian": 0.02010914497077465,
+      "southeast_asian": 0.05511370673775673,
+      "spanish": 0.09072559326887131,
+      "chinese": 0.07209847867488861
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_en__fixed005",
+    "audio_sha256": "8d3ef6653d0388957c17fc62d70763fdcfe867d1e8c9092e6bfbc00058154e52",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.6842694282531738,
+      "british_isles": 0.0687500536441803,
+      "australasian": 0.04475734010338783,
+      "south_asian": 0.026511380448937416,
+      "southeast_asian": 0.023321140557527542,
+      "spanish": 0.08632943779230118,
+      "chinese": 0.06606123596429825
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_read_cs__fixed005",
+    "audio_sha256": "47d9b3bd3b8786ebab4f03afb0870a016ebc83303271bf40e2378dc0b6311720",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.46407631039619446,
+      "british_isles": 0.11848315596580505,
+      "australasian": 0.06442441791296005,
+      "south_asian": 0.06882421672344208,
+      "southeast_asian": 0.02620251290500164,
+      "spanish": 0.1212509274482727,
+      "chinese": 0.13673841953277588
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_read_en__fixed005",
+    "audio_sha256": "eeae46fa63522f25bba21952e03b4e5e402aa0528d36b38dcf514663cd1d93ec",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5081827044487,
+      "british_isles": 0.12056052684783936,
+      "australasian": 0.07205954939126968,
+      "south_asian": 0.047902680933475494,
+      "southeast_asian": 0.03273636847734451,
+      "spanish": 0.12075503170490265,
+      "chinese": 0.09780315309762955
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_cs__fixed005",
+    "audio_sha256": "1205dfccf58903d9a1c3fc138e947eb999be8509b87e491c09543f87b7367a39",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.33944621682167053,
+      "british_isles": 0.13744843006134033,
+      "australasian": 0.14804522693157196,
+      "south_asian": 0.09881311655044556,
+      "southeast_asian": 0.032463278621435165,
+      "spanish": 0.12735827267169952,
+      "chinese": 0.11642548441886902
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_en__fixed005",
+    "audio_sha256": "499e1b0bcc85e562d79b2f394981a9c1ba3606ab1e581399bd0a3dd66a6fa619",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.506714940071106,
+      "british_isles": 0.12687677145004272,
+      "australasian": 0.10130677372217178,
+      "south_asian": 0.06330857425928116,
+      "southeast_asian": 0.012005923315882683,
+      "spanish": 0.10436174273490906,
+      "chinese": 0.08542522042989731
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_read_cs__fixed005",
+    "audio_sha256": "28fc50825bef775711f28d28d4f76a18e4a376d296951004b8ce0f276ccb8e71",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.3982533812522888,
+      "british_isles": 0.10042434930801392,
+      "australasian": 0.07635475695133209,
+      "south_asian": 0.07063538581132889,
+      "southeast_asian": 0.07144834101200104,
+      "spanish": 0.15377995371818542,
+      "chinese": 0.12910379469394684
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_read_en__fixed005",
+    "audio_sha256": "aea040f05ee3ad319b1faf974d5006275c8118d1c72680b7c8ccc0d7d7b398d4",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.7441559433937073,
+      "british_isles": 0.04709072783589363,
+      "australasian": 0.020562926307320595,
+      "south_asian": 0.011379126459360123,
+      "southeast_asian": 0.04322322830557823,
+      "spanish": 0.08018225431442261,
+      "chinese": 0.05340583994984627
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_cs__fixed005",
+    "audio_sha256": "a2737431444a82043245a86d3921e1b3027cf839e1edb862cba88f33cb5984a1",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.6509283185005188,
+      "british_isles": 0.06950941681861877,
+      "australasian": 0.05053587630391121,
+      "south_asian": 0.033260244876146317,
+      "southeast_asian": 0.025861723348498344,
+      "spanish": 0.09783504158258438,
+      "chinese": 0.07206935435533524
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_en__fixed005",
+    "audio_sha256": "7cb6c59f2d88f21bd7627df46a367633eb44c9515464513e2f2041e0cfe96dbf",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5771890878677368,
+      "british_isles": 0.08963732421398163,
+      "australasian": 0.05791778117418289,
+      "south_asian": 0.03188110142946243,
+      "southeast_asian": 0.04486726224422455,
+      "spanish": 0.11229703575372696,
+      "chinese": 0.08621043711900711
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_read_cs__fixed005",
+    "audio_sha256": "3dd9bce85014b3f4e0e1d735456dbfd0c10c66e37c71a7a5f99e6034a0ae93aa",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.29165637493133545,
+      "british_isles": 0.14941808581352234,
+      "australasian": 0.1792018711566925,
+      "south_asian": 0.12058234959840775,
+      "southeast_asian": 0.02447536587715149,
+      "spanish": 0.12327827513217926,
+      "chinese": 0.1113877147436142
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_read_en__fixed005",
+    "audio_sha256": "c118535b8023685211674ac828532fe141c3c6257827f873409d1e73ba8a062c",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.4644891321659088,
+      "british_isles": 0.12227754294872284,
+      "australasian": 0.13494369387626648,
+      "south_asian": 0.06613139808177948,
+      "southeast_asian": 0.015125840902328491,
+      "spanish": 0.10845383256673813,
+      "chinese": 0.08857846260070801
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_cs__fixed005",
+    "audio_sha256": "cda94e584ce54e1dcf5a0ee64badc1891241db386bd577428855dabe87f781f2",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.32140108942985535,
+      "british_isles": 0.1352977305650711,
+      "australasian": 0.1233408972620964,
+      "south_asian": 0.08939516544342041,
+      "southeast_asian": 0.06080934777855873,
+      "spanish": 0.1387755274772644,
+      "chinese": 0.1309802532196045
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_en__fixed005",
+    "audio_sha256": "60ee1f011ed7812e71e2bdc8c677386a8b97a72bd9efec3c8fd93b18b900a3b0",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.2987596392631531,
+      "british_isles": 0.15113329887390137,
+      "australasian": 0.08840380609035492,
+      "south_asian": 0.08839932829141617,
+      "southeast_asian": 0.0780695304274559,
+      "spanish": 0.142887681722641,
+      "chinese": 0.15234670042991638
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_read_cs__affine",
+    "audio_sha256": "46018fc7406120aa62d28ed98c4cc3062d26519e1cf6ad8f7a2459bc958a49b5",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5548231601715088,
+      "british_isles": 0.0630405992269516,
+      "australasian": 0.020430490374565125,
+      "south_asian": 0.03032940812408924,
+      "southeast_asian": 0.12011899799108505,
+      "spanish": 0.11798608303070068,
+      "chinese": 0.09327127039432526
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_read_en__affine",
+    "audio_sha256": "35e78e00cc31670715ab6eb7e27d05293df889e23e77cfdac2a2a0ae268a08e3",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.8041048645973206,
+      "british_isles": 0.04626445472240448,
+      "australasian": 0.020307742059230804,
+      "south_asian": 0.018116412684321404,
+      "southeast_asian": 0.008318775333464146,
+      "spanish": 0.06095137819647789,
+      "chinese": 0.04193641617894173
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_cs__affine",
+    "audio_sha256": "1ddc30ed13a4aab0773a93295555a10a67b52c8ed7c1ab601c24dbe870c438b3",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.7772430181503296,
+      "british_isles": 0.04238832741975784,
+      "australasian": 0.015425287187099457,
+      "south_asian": 0.012169929221272469,
+      "southeast_asian": 0.03170447051525116,
+      "spanish": 0.07023004442453384,
+      "chinese": 0.05083899945020676
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_054_respond_zh_en__affine",
+    "audio_sha256": "6b799823dadae01835f0cc0a6c12bf5aac59bc5bd826b0b3ba6da94845aebb5b",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.8361495137214661,
+      "british_isles": 0.027655651792883873,
+      "australasian": 0.014218932949006557,
+      "south_asian": 0.009430610574781895,
+      "southeast_asian": 0.01875193417072296,
+      "spanish": 0.05701646953821182,
+      "chinese": 0.03677694872021675
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_read_cs__affine",
+    "audio_sha256": "37e255a3a89dccd26635073596b70eb5947062881d01695876d1a9928ef4f994",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.6132597327232361,
+      "british_isles": 0.08259759843349457,
+      "australasian": 0.06287579983472824,
+      "south_asian": 0.037601836025714874,
+      "southeast_asian": 0.021930154412984848,
+      "spanish": 0.0983567163348198,
+      "chinese": 0.08337820321321487
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_read_en__affine",
+    "audio_sha256": "c718a5e5ce5beaefa195a52398f3aaeca84d6a8e38eba5d8ff825170c43cdbc0",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5422947406768799,
+      "british_isles": 0.12467428296804428,
+      "australasian": 0.06798252463340759,
+      "south_asian": 0.04395533353090286,
+      "southeast_asian": 0.02230527251958847,
+      "spanish": 0.11249684542417526,
+      "chinese": 0.08629103749990463
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_cs__affine",
+    "audio_sha256": "bca4b65088159bd0573bd12365720c4644741397318dce79f306175df504adb9",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.3351117968559265,
+      "british_isles": 0.1427316814661026,
+      "australasian": 0.18583793938159943,
+      "south_asian": 0.09631340950727463,
+      "southeast_asian": 0.01980661228299141,
+      "spanish": 0.11300210654735565,
+      "chinese": 0.10719645768404007
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_158_respond_zh_en__affine",
+    "audio_sha256": "c489e24ccd516ff5d222d24488047032a3144b1f9708f599773d7e0ab3643bc5",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.47476857900619507,
+      "british_isles": 0.13432294130325317,
+      "australasian": 0.12068812549114227,
+      "south_asian": 0.06413934379816055,
+      "southeast_asian": 0.01202430296689272,
+      "spanish": 0.10575252026319504,
+      "chinese": 0.08830422908067703
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_read_cs__affine",
+    "audio_sha256": "42fe1fee7645cb24fc3e413aedd5030bea659ccfda64606085036573db1db260",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.40897825360298157,
+      "british_isles": 0.07385062426328659,
+      "australasian": 0.06892725825309753,
+      "south_asian": 0.05476132407784462,
+      "southeast_asian": 0.09696029871702194,
+      "spanish": 0.1663648784160614,
+      "chinese": 0.13015735149383545
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_read_en__affine",
+    "audio_sha256": "6785ac68eb89281d8499785fac57270c07c60b149f4d10cb588aa4134c4d826a",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.7969843149185181,
+      "british_isles": 0.03546580299735069,
+      "australasian": 0.013200999237596989,
+      "south_asian": 0.00743167195469141,
+      "southeast_asian": 0.03837994486093521,
+      "spanish": 0.06615331768989563,
+      "chinese": 0.042383983731269836
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_cs__affine",
+    "audio_sha256": "0400cdc683c29bd7ed12453f94c63f22f26ad2c5c78473fbd3eed2a28da7b91d",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.5274510383605957,
+      "british_isles": 0.0917033851146698,
+      "australasian": 0.0802503451704979,
+      "south_asian": 0.05404822528362274,
+      "southeast_asian": 0.03600340709090233,
+      "spanish": 0.11636868119239807,
+      "chinese": 0.09417488425970078
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_246_respond_zh_en__affine",
+    "audio_sha256": "67e46e4779081a2c6297f8a940b4a183d5b9b6d2db893909f2959328a0218258",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.579524040222168,
+      "british_isles": 0.07403122633695602,
+      "australasian": 0.02521974965929985,
+      "south_asian": 0.020143771544098854,
+      "southeast_asian": 0.10461027175188065,
+      "spanish": 0.11464785039424896,
+      "chinese": 0.08182309567928314
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_read_cs__affine",
+    "audio_sha256": "7e84e6b6de585f7b9d9782dff4a7c67f097231cbe2fd43f74f772259bbb7c984",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.28776177763938904,
+      "british_isles": 0.14943966269493103,
+      "australasian": 0.1894945204257965,
+      "south_asian": 0.12036553770303726,
+      "southeast_asian": 0.02221931330859661,
+      "spanish": 0.12099570035934448,
+      "chinese": 0.1097235307097435
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_read_en__affine",
+    "audio_sha256": "883570fb62210879aeae1722e406f60dc91cda800665d29406e072083f5670b1",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.369159996509552,
+      "british_isles": 0.13181447982788086,
+      "australasian": 0.17495502531528473,
+      "south_asian": 0.09895796328783035,
+      "southeast_asian": 0.015182586386799812,
+      "spanish": 0.11487217247486115,
+      "chinese": 0.09505776315927505
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_cs__affine",
+    "audio_sha256": "2a7898eb6e9c6fc0242048d36d7a038866df869d14e064b764c9122705304d92",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.4835927188396454,
+      "british_isles": 0.10146422684192657,
+      "australasian": 0.08354131132364273,
+      "south_asian": 0.05220921337604523,
+      "southeast_asian": 0.05016369745135307,
+      "spanish": 0.1253078430891037,
+      "chinese": 0.10372103750705719
+    },
+    "top_label": "north_american"
+  },
+  {
+    "id": "natural_v6_288_train_266_respond_zh_en__affine",
+    "audio_sha256": "ff2cac6feb9bcc072ed61b0e377f2b59e9d6a7c40f61efde589dddc1fc4d2803",
+    "status": "ok",
+    "probabilities": {
+      "north_american": 0.4878793954849243,
+      "british_isles": 0.11879607290029526,
+      "australasian": 0.08166689425706863,
+      "south_asian": 0.05474329739809036,
+      "southeast_asian": 0.034568026661872864,
+      "spanish": 0.11635217815637589,
+      "chinese": 0.1059940829873085
+    },
+    "top_label": "north_american"
+  }
+]

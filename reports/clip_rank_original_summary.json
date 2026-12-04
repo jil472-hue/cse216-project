@@ -1,0 +1,146 @@
+{
+  "agreement": {
+    "ylacombe__vox_wavlm": {
+      "generated_target_rank": {
+        "n": 48,
+        "spearman": 0.5196482848458532
+      },
+      "fixed005": {
+        "n": 16,
+        "same_direction": 7,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.03823529411764706
+        }
+      },
+      "affine": {
+        "n": 16,
+        "same_direction": 8,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.15
+        }
+      }
+    },
+    "ylacombe__dima": {
+      "generated_target_rank": {
+        "n": 48,
+        "spearman": 0.1635909683022145
+      },
+      "fixed005": {
+        "n": 16,
+        "same_direction": 9,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.4852941176470588
+        }
+      },
+      "affine": {
+        "n": 16,
+        "same_direction": 4,
+        "delta_rank": {
+          "n": 16,
+          "spearman": -0.4647058823529412
+        }
+      }
+    },
+    "ylacombe__accentcl": {
+      "generated_target_rank": {
+        "n": 48,
+        "spearman": 0.18823273990447245
+      },
+      "fixed005": {
+        "n": 16,
+        "same_direction": 8,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.0
+        }
+      },
+      "affine": {
+        "n": 16,
+        "same_direction": 9,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.0
+        }
+      }
+    },
+    "vox_wavlm__dima": {
+      "generated_target_rank": {
+        "n": 48,
+        "spearman": 0.13666956144159792
+      },
+      "fixed005": {
+        "n": 16,
+        "same_direction": 8,
+        "delta_rank": {
+          "n": 16,
+          "spearman": -0.02058823529411765
+        }
+      },
+      "affine": {
+        "n": 16,
+        "same_direction": 8,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.0058823529411764705
+        }
+      }
+    },
+    "vox_wavlm__accentcl": {
+      "generated_target_rank": {
+        "n": 48,
+        "spearman": 0.08662613981762919
+      },
+      "fixed005": {
+        "n": 16,
+        "same_direction": 13,
+        "delta_rank": {
+          "n": 16,
+          "spearman": 0.6823529411764706
+        }
+      },
+      "affine": {
+        "n": 16,
+        "same_direction": 9,
+        "delta_rank": {
+          "n": 16,
+          "spearman": -0.02941176470588235
+        }
+      }
+    },
+    "dima__accentcl": {
+      "generated_target_rank": {
+        "n": 48,
+        "spearman": -0.29646113764654797
+      },
+      "fixed005": {
+        "n": 16,
+        "same_direction": 5,
+        "delta_rank": {
+          "n": 16,
+          "spearman": -0.30882352941176466
+        }
+      },
+      "affine": {
+        "n": 16,
+        "same_direction": 5,
+        "delta_rank": {
+          "n": 16,
+          "spearman": -0.22058823529411767
+        }
+      }
+    }
+  },
+  "limits": [
+    "Speaker L1 is not human severity; native-like Mandarin speakers are possible",
+    "Generated audio has no ground-truth accent class: agreement is not accuracy",
+    "SAA excluded from AccentCL supervised training per paper;other training overlaps unknown",
+    "Only four generated content groups;steering classifier score reductions are not proven perceived improvement",
+    "Probe was trained on AccentCL labels; its correlation with AccentCL is not independent validation",
+    "Steered states/probe association is intervention-contaminated;baseline separate",
+    "East Asia broader than Chinese;do not average probabilities across models",
+    "Old ARCTIC/L2ARCTIC smoke controls potentially in AccentCL training"
+  ]
+}

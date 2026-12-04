@@ -1,0 +1,1455 @@
+{
+  "job": "1607546",
+  "scope_summary": {
+    "frozen_validation16": {
+      "planned_pairs": 48,
+      "all4_available": 48,
+      "missing": 0,
+      "all4_same_direction": 5,
+      "all4_same_nontie_direction": 5,
+      "majority_size_counts": {
+        "4": 5,
+        "3": 25,
+        "2": 18
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 48,
+          "same_direction": 23,
+          "same_non_tie_direction": 23
+        },
+        "accentcl__vox_wavlm": {
+          "n": 48,
+          "same_direction": 32,
+          "same_non_tie_direction": 32
+        },
+        "accentcl__dima": {
+          "n": 48,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 48,
+          "same_direction": 23,
+          "same_non_tie_direction": 23
+        },
+        "ylacombe__dima": {
+          "n": 48,
+          "same_direction": 23,
+          "same_non_tie_direction": 23
+        },
+        "vox_wavlm__dima": {
+          "n": 48,
+          "same_direction": 24,
+          "same_non_tie_direction": 24
+        }
+      }
+    },
+    "linear_train_train_01": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "3": 15,
+        "2": 11,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        }
+      }
+    },
+    "linear_train_train_02": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 9,
+      "all4_same_nontie_direction": 9,
+      "majority_size_counts": {
+        "2": 10,
+        "4": 9,
+        "3": 13
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        }
+      }
+    },
+    "linear_train_train_03": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "3": 14,
+        "2": 12,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        }
+      }
+    },
+    "linear_train_train_04": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 9,
+      "all4_same_nontie_direction": 9,
+      "majority_size_counts": {
+        "3": 13,
+        "2": 10,
+        "4": 9
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 26,
+          "same_non_tie_direction": 26
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        }
+      }
+    },
+    "linear_train_train_05": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 9,
+      "all4_same_nontie_direction": 9,
+      "majority_size_counts": {
+        "2": 13,
+        "4": 9,
+        "3": 10
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        }
+      }
+    },
+    "linear_train_train_06": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 8,
+      "all4_same_nontie_direction": 8,
+      "majority_size_counts": {
+        "3": 14,
+        "2": 10,
+        "4": 8
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 14,
+          "same_non_tie_direction": 14
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        }
+      }
+    },
+    "native96": {
+      "planned_pairs": 192,
+      "all4_available": 176,
+      "missing": 16,
+      "all4_same_direction": 54,
+      "all4_same_nontie_direction": 25,
+      "majority_size_counts": {
+        "3": 68,
+        "4": 54,
+        "2": 54
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 5,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 176,
+          "same_direction": 100,
+          "same_non_tie_direction": 71
+        },
+        "accentcl__vox_wavlm": {
+          "n": 176,
+          "same_direction": 108,
+          "same_non_tie_direction": 79
+        },
+        "accentcl__dima": {
+          "n": 176,
+          "same_direction": 104,
+          "same_non_tie_direction": 75
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 176,
+          "same_direction": 104,
+          "same_non_tie_direction": 75
+        },
+        "ylacombe__dima": {
+          "n": 176,
+          "same_direction": 110,
+          "same_non_tie_direction": 81
+        },
+        "vox_wavlm__dima": {
+          "n": 176,
+          "same_direction": 110,
+          "same_non_tie_direction": 81
+        }
+      }
+    },
+    "original_content_matched": {
+      "planned_pairs": 512,
+      "all4_available": 500,
+      "missing": 12,
+      "all4_same_direction": 137,
+      "all4_same_nontie_direction": 137,
+      "majority_size_counts": {
+        "4": 137,
+        "2": 122,
+        "3": 241
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 37,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 500,
+          "same_direction": 322,
+          "same_non_tie_direction": 322
+        },
+        "accentcl__vox_wavlm": {
+          "n": 500,
+          "same_direction": 336,
+          "same_non_tie_direction": 336
+        },
+        "accentcl__dima": {
+          "n": 500,
+          "same_direction": 277,
+          "same_non_tie_direction": 277
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 500,
+          "same_direction": 332,
+          "same_non_tie_direction": 332
+        },
+        "ylacombe__dima": {
+          "n": 500,
+          "same_direction": 269,
+          "same_non_tie_direction": 269
+        },
+        "vox_wavlm__dima": {
+          "n": 500,
+          "same_direction": 253,
+          "same_non_tie_direction": 253
+        }
+      }
+    },
+    "rfm_train_train_01": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 10,
+      "all4_same_nontie_direction": 10,
+      "majority_size_counts": {
+        "2": 7,
+        "3": 15,
+        "4": 10
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 23,
+          "same_non_tie_direction": 23
+        }
+      }
+    },
+    "rfm_train_train_02": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "3": 16,
+        "2": 10,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 13,
+          "same_non_tie_direction": 13
+        }
+      }
+    },
+    "rfm_train_train_03": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 7,
+      "all4_same_nontie_direction": 7,
+      "majority_size_counts": {
+        "3": 16,
+        "4": 7,
+        "2": 9
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 14,
+          "same_non_tie_direction": 14
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        }
+      }
+    },
+    "rfm_train_train_04": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 7,
+      "all4_same_nontie_direction": 7,
+      "majority_size_counts": {
+        "3": 17,
+        "2": 8,
+        "4": 7
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        }
+      }
+    },
+    "rfm_train_train_05": {
+      "planned_pairs": 32,
+      "all4_available": 31,
+      "missing": 1,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "2": 7,
+        "3": 18,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 31,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 31,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__dima": {
+          "n": 31,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 31,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__dima": {
+          "n": 31,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "vox_wavlm__dima": {
+          "n": 31,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        }
+      }
+    }
+  },
+  "comparison_summary": {
+    "frozen_validation16 | baseline_reuse -> affine": {
+      "planned_pairs": 16,
+      "all4_available": 16,
+      "missing": 0,
+      "all4_same_direction": 0,
+      "all4_same_nontie_direction": 0,
+      "majority_size_counts": {
+        "3": 11,
+        "2": 5
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 16,
+          "same_direction": 9,
+          "same_non_tie_direction": 9
+        },
+        "accentcl__vox_wavlm": {
+          "n": 16,
+          "same_direction": 9,
+          "same_non_tie_direction": 9
+        },
+        "accentcl__dima": {
+          "n": 16,
+          "same_direction": 5,
+          "same_non_tie_direction": 5
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 16,
+          "same_direction": 8,
+          "same_non_tie_direction": 8
+        },
+        "ylacombe__dima": {
+          "n": 16,
+          "same_direction": 4,
+          "same_non_tie_direction": 4
+        },
+        "vox_wavlm__dima": {
+          "n": 16,
+          "same_direction": 8,
+          "same_non_tie_direction": 8
+        }
+      }
+    },
+    "frozen_validation16 | baseline_reuse -> fixed005": {
+      "planned_pairs": 16,
+      "all4_available": 16,
+      "missing": 0,
+      "all4_same_direction": 3,
+      "all4_same_nontie_direction": 3,
+      "majority_size_counts": {
+        "4": 3,
+        "3": 6,
+        "2": 7
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 16,
+          "same_direction": 8,
+          "same_non_tie_direction": 8
+        },
+        "accentcl__vox_wavlm": {
+          "n": 16,
+          "same_direction": 13,
+          "same_non_tie_direction": 13
+        },
+        "accentcl__dima": {
+          "n": 16,
+          "same_direction": 5,
+          "same_non_tie_direction": 5
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 16,
+          "same_direction": 7,
+          "same_non_tie_direction": 7
+        },
+        "ylacombe__dima": {
+          "n": 16,
+          "same_direction": 9,
+          "same_non_tie_direction": 9
+        },
+        "vox_wavlm__dima": {
+          "n": 16,
+          "same_direction": 8,
+          "same_non_tie_direction": 8
+        }
+      }
+    },
+    "frozen_validation16 | fixed005 -> affine": {
+      "planned_pairs": 16,
+      "all4_available": 16,
+      "missing": 0,
+      "all4_same_direction": 2,
+      "all4_same_nontie_direction": 2,
+      "majority_size_counts": {
+        "3": 8,
+        "4": 2,
+        "2": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 16,
+          "same_direction": 6,
+          "same_non_tie_direction": 6
+        },
+        "accentcl__vox_wavlm": {
+          "n": 16,
+          "same_direction": 10,
+          "same_non_tie_direction": 10
+        },
+        "accentcl__dima": {
+          "n": 16,
+          "same_direction": 6,
+          "same_non_tie_direction": 6
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 16,
+          "same_direction": 8,
+          "same_non_tie_direction": 8
+        },
+        "ylacombe__dima": {
+          "n": 16,
+          "same_direction": 10,
+          "same_non_tie_direction": 10
+        },
+        "vox_wavlm__dima": {
+          "n": 16,
+          "same_direction": 8,
+          "same_non_tie_direction": 8
+        }
+      }
+    },
+    "linear_train_train_01 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "3": 15,
+        "2": 11,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        }
+      }
+    },
+    "linear_train_train_02 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 9,
+      "all4_same_nontie_direction": 9,
+      "majority_size_counts": {
+        "2": 10,
+        "4": 9,
+        "3": 13
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        }
+      }
+    },
+    "linear_train_train_03 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "3": 14,
+        "2": 12,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        }
+      }
+    },
+    "linear_train_train_04 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 9,
+      "all4_same_nontie_direction": 9,
+      "majority_size_counts": {
+        "3": 13,
+        "2": 10,
+        "4": 9
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 26,
+          "same_non_tie_direction": 26
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        }
+      }
+    },
+    "linear_train_train_05 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 9,
+      "all4_same_nontie_direction": 9,
+      "majority_size_counts": {
+        "2": 13,
+        "4": 9,
+        "3": 10
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        }
+      }
+    },
+    "linear_train_train_06 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 8,
+      "all4_same_nontie_direction": 8,
+      "majority_size_counts": {
+        "3": 14,
+        "2": 10,
+        "4": 8
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 14,
+          "same_non_tie_direction": 14
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 20,
+          "same_non_tie_direction": 20
+        }
+      }
+    },
+    "native96 | baseline_reuse -> dynamic005": {
+      "planned_pairs": 96,
+      "all4_available": 88,
+      "missing": 8,
+      "all4_same_direction": 36,
+      "all4_same_nontie_direction": 7,
+      "majority_size_counts": {
+        "3": 28,
+        "2": 24,
+        "4": 36
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 2,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 88,
+          "same_direction": 57,
+          "same_non_tie_direction": 28
+        },
+        "accentcl__vox_wavlm": {
+          "n": 88,
+          "same_direction": 54,
+          "same_non_tie_direction": 25
+        },
+        "accentcl__dima": {
+          "n": 88,
+          "same_direction": 63,
+          "same_non_tie_direction": 34
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 88,
+          "same_direction": 55,
+          "same_non_tie_direction": 26
+        },
+        "ylacombe__dima": {
+          "n": 88,
+          "same_direction": 58,
+          "same_non_tie_direction": 29
+        },
+        "vox_wavlm__dima": {
+          "n": 88,
+          "same_direction": 61,
+          "same_non_tie_direction": 32
+        }
+      }
+    },
+    "native96 | baseline_reuse -> fixed005": {
+      "planned_pairs": 96,
+      "all4_available": 88,
+      "missing": 8,
+      "all4_same_direction": 18,
+      "all4_same_nontie_direction": 18,
+      "majority_size_counts": {
+        "3": 40,
+        "4": 18,
+        "2": 30
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 3,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 88,
+          "same_direction": 43,
+          "same_non_tie_direction": 43
+        },
+        "accentcl__vox_wavlm": {
+          "n": 88,
+          "same_direction": 54,
+          "same_non_tie_direction": 54
+        },
+        "accentcl__dima": {
+          "n": 88,
+          "same_direction": 41,
+          "same_non_tie_direction": 41
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 88,
+          "same_direction": 49,
+          "same_non_tie_direction": 49
+        },
+        "ylacombe__dima": {
+          "n": 88,
+          "same_direction": 52,
+          "same_non_tie_direction": 52
+        },
+        "vox_wavlm__dima": {
+          "n": 88,
+          "same_direction": 49,
+          "same_non_tie_direction": 49
+        }
+      }
+    },
+    "original_content_matched | read_en -> read_cs": {
+      "planned_pairs": 256,
+      "all4_available": 251,
+      "missing": 5,
+      "all4_same_direction": 73,
+      "all4_same_nontie_direction": 73,
+      "majority_size_counts": {
+        "4": 73,
+        "2": 58,
+        "3": 120
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 19,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 251,
+          "same_direction": 172,
+          "same_non_tie_direction": 172
+        },
+        "accentcl__vox_wavlm": {
+          "n": 251,
+          "same_direction": 172,
+          "same_non_tie_direction": 172
+        },
+        "accentcl__dima": {
+          "n": 251,
+          "same_direction": 141,
+          "same_non_tie_direction": 141
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 251,
+          "same_direction": 173,
+          "same_non_tie_direction": 173
+        },
+        "ylacombe__dima": {
+          "n": 251,
+          "same_direction": 138,
+          "same_non_tie_direction": 138
+        },
+        "vox_wavlm__dima": {
+          "n": 251,
+          "same_direction": 118,
+          "same_non_tie_direction": 118
+        }
+      }
+    },
+    "original_content_matched | respond_zh_en -> respond_zh_cs": {
+      "planned_pairs": 256,
+      "all4_available": 249,
+      "missing": 7,
+      "all4_same_direction": 64,
+      "all4_same_nontie_direction": 64,
+      "majority_size_counts": {
+        "4": 64,
+        "2": 64,
+        "3": 121
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 18,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 249,
+          "same_direction": 150,
+          "same_non_tie_direction": 150
+        },
+        "accentcl__vox_wavlm": {
+          "n": 249,
+          "same_direction": 164,
+          "same_non_tie_direction": 164
+        },
+        "accentcl__dima": {
+          "n": 249,
+          "same_direction": 136,
+          "same_non_tie_direction": 136
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 249,
+          "same_direction": 159,
+          "same_non_tie_direction": 159
+        },
+        "ylacombe__dima": {
+          "n": 249,
+          "same_direction": 131,
+          "same_non_tie_direction": 131
+        },
+        "vox_wavlm__dima": {
+          "n": 249,
+          "same_direction": 135,
+          "same_non_tie_direction": 135
+        }
+      }
+    },
+    "rfm_train_train_01 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 10,
+      "all4_same_nontie_direction": 10,
+      "majority_size_counts": {
+        "2": 7,
+        "3": 15,
+        "4": 10
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 22,
+          "same_non_tie_direction": 22
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 23,
+          "same_non_tie_direction": 23
+        }
+      }
+    },
+    "rfm_train_train_02 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "3": 16,
+        "2": 10,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 1,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 13,
+          "same_non_tie_direction": 13
+        }
+      }
+    },
+    "rfm_train_train_03 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 7,
+      "all4_same_nontie_direction": 7,
+      "majority_size_counts": {
+        "3": 16,
+        "4": 7,
+        "2": 9
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 16,
+          "same_non_tie_direction": 16
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 14,
+          "same_non_tie_direction": 14
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        }
+      }
+    },
+    "rfm_train_train_04 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 32,
+      "missing": 0,
+      "all4_same_direction": 7,
+      "all4_same_nontie_direction": 7,
+      "majority_size_counts": {
+        "3": 17,
+        "2": 8,
+        "4": 7
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 32,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 32,
+          "same_direction": 21,
+          "same_non_tie_direction": 21
+        },
+        "accentcl__dima": {
+          "n": 32,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "ylacombe__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        },
+        "vox_wavlm__dima": {
+          "n": 32,
+          "same_direction": 18,
+          "same_non_tie_direction": 18
+        }
+      }
+    },
+    "rfm_train_train_05 | baseline_reuse -> affine": {
+      "planned_pairs": 32,
+      "all4_available": 31,
+      "missing": 1,
+      "all4_same_direction": 6,
+      "all4_same_nontie_direction": 6,
+      "majority_size_counts": {
+        "2": 7,
+        "3": 18,
+        "4": 6
+      },
+      "all4_same_and_each_abs_delta_ge_point01": 0,
+      "detector_pairs": {
+        "accentcl__ylacombe": {
+          "n": 31,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__vox_wavlm": {
+          "n": 31,
+          "same_direction": 19,
+          "same_non_tie_direction": 19
+        },
+        "accentcl__dima": {
+          "n": 31,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__vox_wavlm": {
+          "n": 31,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        },
+        "ylacombe__dima": {
+          "n": 31,
+          "same_direction": 15,
+          "same_non_tie_direction": 15
+        },
+        "vox_wavlm__dima": {
+          "n": 31,
+          "same_direction": 17,
+          "same_non_tie_direction": 17
+        }
+      }
+    }
+  },
+  "limits": [
+    "Agreement of sign, not numerical equality or accuracy",
+    "Target labels differ:EastAsia broader thanChinese; no cross-model averaging",
+    "Numerical tie tolerance1e-10; point01 only disclosed sensitivity flag, not calibrated human threshold",
+    "Original content-matched corpus presently only two completed128-content batches, not full5168",
+    "Frozen16 validation covers four contents; controller-training and native96 are development panels",
+    "Crop boundaries may differ between generated versions; same exact clip across detectors within each version",
+    "Identical output bytes may reuse exact target score, not necessarily zero latent editing"
+  ]
+}

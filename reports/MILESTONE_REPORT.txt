@@ -1,0 +1,101 @@
+CSE216 Milestone Report �� verified text snapshot
+Source: https://docs.google.com/document/d/1UtThyoaaPNtBZmfHfPy2SMhMuqwEbFbzlwsbBy90vQQ
+Revision: AHj4eMRSogkk3T_YAO9DJVn5cYUWdJY-IKFsj6HMGOMWZhRv_lq50bHnXYW0HfL6RfEmC1jxyvV0RoacesDVMr0aTSnydWLxDbWHr6pRg-A
+Note: text snapshot; native Google Docs retains the formatted layout and table.
+
+Accent Change in Bilingual Voice Interaction
+
+Milestone Report 2
+
+Zoey Li, Wenxuan Guo, Ziyao Zhou | Group AAA
+
+COGS 230 / CSE 216 | Fall 2026 | Updated 23 November 2026
+
+Current Progress
+
+We have built a bilingual speech interaction prototype using Qwen/Qwen2.5-Omni-7B and conducted an initial experiment to learn how much activation steering is needed to reduce the Chinese accent in generated English, as measured by AccentCL. All experiments use the same Chelsie voice.
+
+Completed milestone: probe training. We trained a ridge probe with five-fold, content-grouped cross-validation on 5,168 development windows to predict AccentCL's Chinese-class probability from Talker layer-15 activations. The probe uses the previous two seconds of activations and updates the steering strength along a fixed direction every 0.5 seconds. 
+
+Completed milestone: learned steering parameters. We optimized both parameters of a linear strength function, alpha(t) = a + b �� probe(t), based on the generated speech. We used eight different contents under four conditions (32 inputs) and evaluated six new candidate policies, generating 192 training recordings. Our objective was to reduce AccentCL scores while penalizing increases in ASR word error rate (WER), changes in speech duration, and clipping. Both positive and negative coefficients were allowed without preset bounds. The selected parameters were a = 0.025 and b = 0.125.
+
+Preliminary held-out-content results. We evaluated the learned policy on four unseen coefficient-validation contents under four conditions (16 inputs). The mean AccentCL Chinese-class probability decreased from 0.1049 to 0.0844, a relative reduction of 19.5%. Scores decreased in 13 of the 16 cases. In comparison, fixed-strength steering produced a mean score of 0.0933. We also observed a decrease in Whisper-estimated WER from 0.1549 to 0.0686 with learned steering, while fixed-strength steering produced a WER of 0.1668.
+
+Evaluation procedure. We used Whisper to identify English segments and evaluated them with the seven-class AccentCL checkpoint, accentcl_spanish_chinese.pt [1, 2]. Original and steered recordings were generated using the same content, voice, generation settings, and backend. Since steering can change speech duration, the English segments used for scoring may differ slightly between recordings.
+
+Preliminary Human Listening Results
+
+Method
+
+Mean accent (lower)
+
+Mean naturalness (higher)
+
+Original
+
+2.45
+
+5.35
+
+Fixed strength
+
+2.33
+
+5.60
+
+Learned linear
+
+2.28
+
+5.35
+
+Two participants listened to the same 20 sets of recordings, each containing the Original, Fixed-strength, and Learned Linear versions. This gave us 60 unique clips and 120 individual ratings. The three methods were presented in random order without revealing their identities. Participants rated accent strength from 1 (almost no Chinese accent) to 7 (very strong Chinese accent) and naturalness from 1 (very unnatural) to 7 (very natural). Ties were allowed.Learned Linear received the lowest average accent rating, while Fixed-strength steering received the highest naturalness rating. 	Compared with Original, Linear received lower accent ratings in 16 out of 40 comparisons, the same ratings in 14, and higher ratings in 10.
+
+Interestingly, the two listeners often disagreed on which recordings had stronger accents (Spearman rho = 0.07). We also found a weak correlation between average human accent ratings and AccentCL scores (rho = 0.13). This raises a question about how closely AccentCL captures the accent differences that bilingual listeners actually notice.
+
+For this initial study, we selected 20 triplets from 12 different source contents, focusing on recordings with relatively large differences in AccentCL scores. Some of these recordings were also used during controller development.
+
+Cross-detector evaluation
+
+We completed an exploratory audit using AccentCL and three additional released classifiers: MMS-based ylacombe/accent-classifier (Chinese), Vox-Profile WavLM (East Asia), and dima806 (Mandarin, diagnostic only) [3,4,6]. In 512 planned, content-matched comparisons of English-only versus code-switched conditions, 500 had scores from all four detectors and 12 were missing. Vox-Profile agreed most often with AccentCL on which member had the higher target-class score: 336/500 comparisons, versus 322/500 for MMS and 277/500 for dima806. On 48 comparisons among Original, Fixed, and Linear in the frozen 16-case validation subset, the corresponding counts were 32/48, 23/48, and 16/48. Pairs can share recordings and content, so these are descriptive agreement counts, not independent accuracy trials.
+
+The answer depends on the definition of alignment. Across the 48 individual generated clips in that validation subset, MMS had the highest score-rank correlation with AccentCL, but it was weak (Spearman rho = 0.188; Vox-Profile = 0.087; dima806 = -0.296). For Fixed-versus-Original score changes, Vox-Profile agreed on direction in 13/16 cases, whereas for Linear-versus-Original it agreed in 9/16. We therefore retain Vox-Profile as a secondary check of paired change direction, alongside MMS as a Chinese-label sensitivity check; neither validates AccentCL as a gold standard. These choices are exploratory and must be assessed on new data. Detector probabilities are not calibrated accent strength, and agreement with AccentCL does not establish agreement with listeners.
+
+Planned Activities
+
+Evaluate live bilingual interaction. So far, we have mainly evaluated steering on controlled inputs. We want to see whether it also works during actual bilingual conversations. Participants will speak Chinese for several turns before switching to English or code-switching within a conversation. We will compare Original, Fixed, and Linear using both replayed ASCEND audio and spontaneous participant interactions. In addition to AccentCL scores, we will ask participants to evaluate accent strength, naturalness, intelligibility, and listening effort.
+
+Expand the coefficient-learning experiment. We are expanding our training dataset to 256 contents under four conditions (1,024 inputs), with another 64 contents under the same conditions (256 inputs) for validation. We will compare training sizes of 32, 64, 128, and 256 contents to understand whether learning from more examples improves the steering policy, particularly in terms of validation loss and WER. We will finalize the policy before evaluating it on the test set.
+
+Validate steering beyond AccentCL. We use AccentCL because it provides an accessible checkpoint with an explicit Chinese-accent category and reproducible continuous outputs [1,2]. However, using it for probe labels, controller optimization, and final evaluation can favor changes that satisfy this particular detector. Its class probabilities are not calibrated perceptual accent-strength scores. Our preliminary listener study and completed multi-detector audit show that evaluators can disagree on individual recordings.
+
+We will report AccentCL together with Vox-Profile WavLM and MMS on identical eligible English audio segments, retaining detector-specific class distributions, paired changes, and missing cases. Vox-Profile was the closest to AccentCL for paired ordering in the completed audit, while MMS was closest for clip-level rank correlation; neither was consistently aligned across every comparison. East Asia is broader than Chinese, and shared training data and synthetic-speech domain mismatch remain possible. We will not average incompatible probabilities or select a detector solely because it supports the steering result. Blinded human ratings will separately assess Chinese-accent strength, naturalness, and intelligibility. ASR WER will measure content preservation, not accent strength. Evaluators reserved for validation will not also supply optimization labels.
+
+Expand participant recruitment.We plan to expand the pilot to 4�C6 Mandarin-English bilingual listeners before conducting a larger study. We will obtain consent and record language proficiency and accent familiarity. Future comparisons will counterbalance method order and assess accent strength, naturalness, comprehension, and listening effort separately.
+
+Develop the main study and benchmark. Based on feedback from the pilot study, we will refine our rating scales and session design before recruiting approximately 24 additional participants. We will include both controlled reading and conversational responses to examine how steering affects speech quality, content, and user preferences. We also plan to build a benchmark containing generated recordings, generation settings, failures, automated scores, and human ratings. Participant recordings will only be released publicly with separate consent.
+
+Investigate language-training composition and accent interference. Our pre-training research question is: under a matched speech-generation architecture and training recipe, does English-only versus Mandarin-English speech training change perceived Chinese-accent strength in English output, and is any difference larger immediately after a Chinese-to-English switch than during English-only output? The hypothesis is cross-language interference, not an established explanation of Qwen's behavior. A causal test would require matched model capacity, initialization, total training hours, English-speaker/accent composition, optimization budget, and evaluation texts, with the Mandarin/English allocation explicitly varied. This controlled pre-training experiment is future work, not a completed milestone or a commitment to pretrain a large model within the course.
+
+For the feasible released-model comparison, we have selected a Mandarin-only Icefall VITS model trained on AISHELL-3 and an English-only VITS model trained on LJSpeech [5]. Each monolingual model will read only its corresponding language. The English model can be compared with bilingual models on matched English texts; the Mandarin model provides a Chinese-generation control and will not be ranked using an English-accent classifier. Pure Chinese, pure English, Chinese-to-English, English-to-Chinese, and mixed-output conditions will be tested only where the model supports them; code-switching and audio-conditioned dialogue remain separate bilingual-model tasks. The models differ in speakers, data scale, and training implementation, so this comparison cannot isolate a causal effect of bilingual pre-training. We have not verified a released, fully matched monolingual/bilingual checkpoint pair.
+
+Desired Feedback
+
+We would like feedback on three points: whether the explicit English-only versus Mandarin-English pre-training question is appropriate as future work, whether the proposed exploratory checkpoint comparison and independent evaluation are sufficiently scoped, and what the live interaction evaluation should prioritize.
+
+References
+
+[1] Tseng et al. (2026). AccentCL: Robust Accent Classification with Incremental Expansion. arXiv:2610.07426. https://arxiv.org/abs/2610.07426
+
+[2] Official AccentCL model card, Evaluation Results. https://huggingface.co/Morris88826/accentcl (accessed 5 November 2026).
+
+[3] ylacombe. Accent-classifier checkpoint. https://huggingface.co/ylacombe/accent-classifier (model documentation is incomplete; label mapping verified in our saved checkpoint audit).
+
+[4] Feng et al. (2025). Vox-Profile: A Speech Foundation Model Benchmark for Characterizing Diverse Speaker and Speech Traits. https://arxiv.org/abs/2505.14648 ; checkpoint: https://huggingface.co/tiantiaf/wavlm-large-narrow-accent
+
+[5] k2-fsa. VITS pretrained-model documentation: AISHELL-3 Mandarin-only and LJSpeech English-only checkpoints. https://k2-fsa.github.io/sherpa/onnx/tts/pretrained_models/vits.html
+
+[6] dima806. Multiple accent classification checkpoint (Mandarin label; used as an exploratory diagnostic). https://huggingface.co/dima806/multiple_accent_classification
+
+AI assistance. ChatGPT assisted with drafting, organization, and summarizing recorded experimental results and anonymized participant ratings.
+

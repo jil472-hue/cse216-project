@@ -1,0 +1,12 @@
+{
+  "outputs/cse216_milestone_two_listeners/RATINGS_ANALYSIS.json": "7c3de491b12c47739a92cfcbdb9e5828e8e1b74b3073fb1c932aa861f9b18e30",
+  "outputs/accent_crosscheck_v2/MANIFEST.json": "b653bc99ac639d776d9d56976c6e27fc8df9e7dd576cb620c06d24706003d2e8",
+  "outputs/accent_crosscheck_v2/accentcl/RESULTS.json": "143d58afbe9fbbf44f39394ab70ba584b28c2567fc6f24bf9e6b99c44ded4530",
+  "outputs/accent_crosscheck_v2/ylacombe/RESULTS.json": "cf7ee2cf0f1c4b03f9ccca884efa39e62568ef67e674ae3e56b6c56c574f6a88",
+  "outputs/accent_crosscheck_v2/vox_wavlm/RESULTS.json": "905fbca6e2ad7bef4fa9010ca1dc2d5fc44d5e24902fbd7b3cb037500ff14fa3",
+  "outputs/accent_crosscheck_v2/dima/RESULTS.json": "6b485ae8d33f94feeff41403d835c206cf938c77140e7087d741a5bd647f86ac",
+  "outputs/accent_crosscheck_pairwise_v1/EVERY_PAIR.csv": "043c04de9da508cac88649a6eeb9d9b9258071a1d05dbb44bb21efde48081ea4",
+  "outputs/accent_crosscheck_pairwise_v1/PAIRWISE_REPORT.json": "78cf3175272400f4c25d956b44435dcfad657ceb99afca648676408b41ae0b40",
+  "outputs/accent_crosscheck_v2/CROSSCHECK_REPORT.json": "3aa9849ce7c44d4c304a3317482e8d7956b9a14acef128389b46383812473c96",
+  "outputs/accent_crosscheck_v2/MODEL_SPECS_CHILD.json": "99bed844a6dc41aa69538f75afd6c3a13fea35ffce3e5c210afe4f8ea4c488ac"
+}
