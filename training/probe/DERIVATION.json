@@ -1,0 +1,9 @@
+{
+  "parent_source_sha256": "3cb3c6265f18453cedff07ff4b0ed005cc34aa7f2efdf09765fdeb8bf6822ded",
+  "parent_function_AST_sha256": "a065ff94ce3f1363aa8b82c4bf17e1fb2e23dc50f6789399e0844d5cef0073ff",
+  "derived_function_sha256": "6d315264195a27d8fe018cd517c6e7dde574ab141e8aea54f916477cd6904a54",
+  "derivation": "Only planned384/96 counts and natural_v6_288 group prefix/ordinal packing changed; same array reads, L15 FP64 extraction, raw y, timings, source ownership hashes and coverage80pct.",
+  "source_preparation_only": true,
+  "fits_started": 0,
+  "count_transform": "AST int512->384 and128->96 in original function, including coverage assertions and metadata; prefix natural_v5_512_train_->natural_v6_288_train_"
+}

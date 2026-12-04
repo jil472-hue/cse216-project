@@ -1,0 +1,14 @@
+{
+  "schema": "expand1152-reviewed-finite-source-package-v1",
+  "new_fits": 5,
+  "recipe": "original_cap1_alpha_per_N",
+  "source_hashes": {
+    "train_expanded.py": "b670544ae30385e7477ecf6589509e79a44993ffd80227ec49a384544182571b",
+    "new_inputs_288.py": "6d315264195a27d8fe018cd517c6e7dde574ab141e8aea54f916477cd6904a54",
+    "PLAN.json": "89a9b94afffd6508f75d97e3067e235373098a55189b523502bdd1dbc41a14b7",
+    "DERIVATION.json": "91093e281dca946f86346505fe74de7fe6560951f9fb7cfd2d39c48dc0cca7de"
+  },
+  "user_authorized_data_only_expansion": true,
+  "fresh_confirmation_access": false,
+  "root_review": "same current4029 inputs, plus actual new3shards; old folds and comparison rows unchanged; shard2storage child identity explicit; no source search/refits"
+}

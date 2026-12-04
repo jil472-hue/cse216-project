@@ -1,0 +1,42 @@
+{
+  "job": "1606394",
+  "status": "PASS",
+  "checks": [
+    {
+      "signed_alpha": 0.0,
+      "norm_preserved": true,
+      "zero_exact": true
+    },
+    {
+      "signed_alpha": -0.05,
+      "norm_preserved": true,
+      "zero_exact": false
+    },
+    {
+      "signed_alpha": 0.05,
+      "norm_preserved": true,
+      "zero_exact": false
+    },
+    {
+      "signed_alpha": -2.0,
+      "norm_preserved": true,
+      "zero_exact": false
+    },
+    {
+      "signed_alpha": 2.0,
+      "norm_preserved": true,
+      "zero_exact": false
+    },
+    {
+      "signed_alpha": -100.0,
+      "norm_preserved": true,
+      "zero_exact": false
+    },
+    {
+      "signed_alpha": 100.0,
+      "norm_preserved": true,
+      "zero_exact": false
+    }
+  ],
+  "negative_large_and_positive_large_not_clipped": true
+}

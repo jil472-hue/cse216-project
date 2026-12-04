@@ -1,0 +1,41 @@
+{
+  "signed_affine_coefficients": [
+    0.025,
+    0.125
+  ],
+  "continuous_controller_sha256": "4dd04debb56d05796b500bd3e690d76ceb14955a193c7592d485525826343dda",
+  "version": "omni-steering-expand96-native-v1",
+  "feature_version": "talker-all24-compact25-v1",
+  "run_id": "validation_frozen_best",
+  "model": "/var/tmp/accentcl_arm_omni_assets_v1_jil472/models/qwen",
+  "model_config_sha256": "f85f5a078951471e32d6ce5dd169acf619e3480c83daf195e5016ef3eb89b1a9",
+  "speaker": "Chelsie",
+  "seed": 42,
+  "decoder_seed": 43,
+  "steering_applied": true,
+  "max_new_tokens": 3072,
+  "thinker_max_new_tokens": 256,
+  "cases_sha256": "fba7c30aebddd24691a6567e832bb44b714f4f315b146fbad1a5d122c5002f65",
+  "window_codes": 25,
+  "system": "You are Qwen, a virtual human developed by the Qwen Team, Alibaba Group, capable of perceiving auditory and visual inputs, as well as generating text and speech.",
+  "runner_sha256": "8975c79cd364615876f5b6574237e8cebfb53dd6394334ea908e5b145bd39050",
+  "compact_export_sha256": "b3c77989fa983850a9cda726085ac400588a6bf0b7bb6065878c2408cdcc33a8",
+  "legacy_hooks_sha256": "abd7d84c4620d16dd69376212852fd5bb6f0f6e05761915cf0309f81900ed7a1",
+  "context_helper_sha256": "3792bf5322489ba1adfbab1305984b5d08dde8b91a9d785ab3a4d581500d71ea",
+  "output_label_policy": "Output accent remains unlabelled; input accent/elicitation fields are experimental conditions only.",
+  "feature_policy": "Original compact all24 summaries plus FP32 L15 trace from the same forward pass; prefill/terminal mapping preserved.",
+  "raw_capture_helper_sha256": "b9170bd2c84f9405721820026cf34430fc1c4579e048d6e0b88373073b16b5e0",
+  "deployment_limit": "Thinker text then Talker codes then full-utterance token2wav; not full-duplex waveform streaming.",
+  "runtime_profile": {
+    "purpose": "Fixed remaining natural cases on SSRDE ARM; runtime differs from frozen x86",
+    "python": "3.12.3",
+    "python_implementation": "CPython",
+    "architecture": "aarch64",
+    "torch": "2.13.0+cu130",
+    "torch_cuda_build": "13.0",
+    "transformers": "4.52.3",
+    "numpy": "1.26.4",
+    "soundfile": "0.12.1",
+    "bitwise_x86_equivalence_claimed": false
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "files": {
+    "training/probe/train_expanded.py": {
+      "source": "work/accentcl_expand1152_v1/fit_original_recipe_v1/train_expanded.py",
+      "sha256": "b670544ae30385e7477ecf6589509e79a44993ffd80227ec49a384544182571b"
+    },
+    "training/probe/new_inputs_288.py": {
+      "source": "work/accentcl_expand1152_v1/fit_original_recipe_v1/new_inputs_288.py",
+      "sha256": "6d315264195a27d8fe018cd517c6e7dde574ab141e8aea54f916477cd6904a54"
+    },
+    "training/probe/PLAN.json": {
+      "source": "work/accentcl_expand1152_v1/fit_original_recipe_v1/PLAN.json",
+      "sha256": "89a9b94afffd6508f75d97e3067e235373098a55189b523502bdd1dbc41a14b7"
+    },
+    "training/probe/SOURCE_MANIFEST.json": {
+      "source": "work/accentcl_expand1152_v1/fit_original_recipe_v1/SOURCE_MANIFEST.json",
+      "sha256": "c8158c731f8219fd20a3192e174fc2a0ab0ff1d3718dff61577dc5d8cead4b37"
+    },
+    "training/probe/DERIVATION.json": {
+      "source": "work/accentcl_expand1152_v1/fit_original_recipe_v1/DERIVATION.json",
+      "sha256": "91093e281dca946f86346505fe74de7fe6560951f9fb7cfd2d39c48dc0cca7de"
+    },
+    "training/probe/train_primary512.py": {
+      "source": "work/accentcl_natural_expansion_v5_512/primary512_fit_stage2_mixed_runtime_v1/train_primary512.py",
+      "sha256": "3cb3c6265f18453cedff07ff4b0ed005cc34aa7f2efdf09765fdeb8bf6822ded"
+    },
+    "training/controller/continuous_controller.py": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/continuous_controller.py",
+      "sha256": "4dd04debb56d05796b500bd3e690d76ceb14955a193c7592d485525826343dda"
+    },
+    "training/controller/optimize.py": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/optimize.py",
+      "sha256": "b716662be525ff0dd752be77ef39a64b54113789dd158962449c8d5e7759585f"
+    },
+    "training/controller/PLAN.json": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/PLAN.json",
+      "sha256": "ec593b1d15619a2b4d08adcfbe1985368eb892c5ae3bd1692da787002e693ca5"
+    },
+    "training/controller/FROZEN_BEST_POLICY.json": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/FROZEN_BEST_POLICY.json",
+      "sha256": "c028a22aa8ec18a89c589e031c72eb77463b903d4d697f2dd194afd1a80ae7b1"
+    },
+    "training/controller/OPTIMIZATION_HISTORY.json": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/OPTIMIZATION_HISTORY.json",
+      "sha256": "404e66c45fc6bb1309abccd07f0a7df700876575bac46e0e34665259bc969f91"
+    },
+    "training/controller/VALIDATION_RESULT.json": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/VALIDATION_RESULT.json",
+      "sha256": "e799b0fa2b1d0b6f2181326ddfd6f346d805abee927b76cac54bcdaa8a9dce0f"
+    },
+    "training/controller/SIGNED_CONTROLLER_QA.json": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/SIGNED_CONTROLLER_QA.json",
+      "sha256": "6d7b147f2f9455f891695307bff0d5203a72c8528e477b214ad1233d9ef06e59"
+    },
+    "training/controller/run_config.json": {
+      "source": "outputs/accentcl_linear_rfm_comparison_v1/linear/validation_frozen_best/generated/run_config.json",
+      "sha256": "f7902c0d3fd02f59dc96c67036f1f2f329af1bd8ad7fa7b087693ef9f11b2abe"
+    },
+    "training/controller/asr_template.py": {
+      "source": "work/accentcl_gain_opt_v1/asr_template.py",
+      "sha256": "714731b7d63d8a5cb18680f4d1f40b5160322ab22090254fd60bd405be2782f6"
+    },
+    "training/controller/lid_template.py": {
+      "source": "work/accentcl_gain_opt_v1/lid_template.py",
+      "sha256": "68f983fd857bffcfe9775d1fd596cb6ac5938445b6f426e5a6d65387699ece69"
+    },
+    "training/controller/report_template.py": {
+      "source": "work/accentcl_gain_opt_v1/report_template.py",
+      "sha256": "0ef612c22ca93d230b85a91f7d36f38c80a217b8668e752fbe1999f0fd00c7bb"
+    },
+    "analysis/supplement_audit.py": {
+      "source": "work/cse216_feedback_review/supplement_audit.py",
+      "sha256": "35c73951fd5d0d189aff1e0acaae0a3ba0c1ca627b50734d8a7f524aee3b3275"
+    }
+  },
+  "readback_job": 1674030,
+  "audit_job": 1674046,
+  "audio_regenerated": false,
+  "transcripts_not_released": true
+}

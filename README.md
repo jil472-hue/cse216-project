@@ -2,7 +2,7 @@
 
 Accent change in bilingual voice interaction: milestone analysis and numeric research data.
 
-Research code, anonymized numeric data and milestone report for **jil472-hue/cse216-project** (private repository). The report and this release were reviewed and approved by the project owner.
+Research code, anonymized numeric data and milestone report for **jil472-hue/cse216-project** (public repository). The report and this release were reviewed and approved by the project owner.
 
 The packaged numeric analysis was actually executed on SSRDE a01 CPU in Slurm job **1673617**, **COMPLETED 0:0**. The headline listener means, clip-rank correlations and paired agreement counts were reproduced; the output is included as `reports/REPRODUCED.json`. No audio was regenerated or rescored for this verification.
 
@@ -56,3 +56,7 @@ Only the named scopes in the reproduction script enter the headline comparison. 
 ## Language-model comparison scope
 
 Mandarin-only VITS reads Mandarin only; English-only VITS reads English only. The English baseline can be compared with bilingual systems on matched English texts. Mandarin outputs are a Chinese-generation control, not English-accent samples. Code-switch and real audio-conditioned response tests belong to bilingual models. Different released models do not isolate the causal effect of pretraining language composition.
+
+## Final-paper supplement
+
+`training/` now contains archival probe/controller source, frozen plans, search history, policy and run configuration. Read `training/README.md` for required historical inputs and portability limits. This is source transparency, not a standalone retraining package. `data/validation_wer.json` provides the 48 case-level WER records; `reports/SUPPLEMENT_AUDIT.json` verifies their means and reports explicitly seeded content-cluster listener intervals (SSRDE CPU job 1674046). No speech was regenerated or rescored. Consent materials, participant background, demo video and full AI chat exports remain unprovided.

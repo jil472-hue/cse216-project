@@ -1,0 +1,770 @@
+[
+  {
+    "source_id": "natural_v6_288_train_266_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.0392156862745098,
+    "audio_sha256": "fd151e81bdc73a97432d809f34899a14fab75b33625b8c4f294b60072f91648d",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 17.64,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.13725490196078433,
+    "audio_sha256": "c455ccba2754872f474004e3f7a6b6d4a4bb94d341c780faacf83964d869ff2a",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 6.75,
+      "end_s": 24.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.0392156862745098,
+    "audio_sha256": "b2373e6ddf0c5d0336b3b4c3f005999202a9b3fbe3f1956c0fbe91ab1711e576",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 20.56,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.1568627450980392,
+    "audio_sha256": "092ce06a473f7c55f164569416be5cfed690d6410d51c3f7b63013322ec8b22e",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 6.0,
+      "end_s": 21.5,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.03571428571428571,
+    "audio_sha256": "aa1ccb1b51c7d2b2aff9836dfe83731022a2cf8b28125f9923a03c536b2f2f64",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.04,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.10714285714285714,
+    "audio_sha256": "801b71c455bcc9f4bf26fbc4daa18ac7161b248f4aa58baee86d09d08da0df4f",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.0,
+      "end_s": 25.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.017857142857142856,
+    "audio_sha256": "435f30c0723e9e02281e0ab64e812abab83bc750396d97adc27d13411517e1a8",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 19.16,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.05357142857142857,
+    "audio_sha256": "72e50078366624297c16b4ac3800018d0585ed4cc92e42f7ba310151399683a0",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.5,
+      "end_s": 27.5,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.018867924528301886,
+    "audio_sha256": "b57bf6e3a4eb5d849e5d61be51b606db5c18678572718a06393738e59396b3da",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 22.54,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.660377358490566,
+    "audio_sha256": "db18a77df9b380f1f10c4ff6d74f8d12caa97323d750a19a59d2403bf1951dcc",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.25,
+      "end_s": 27.0,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "b9f290da6ac614dae6a4348ec201316b66a2577f73e02dd5ce42f32891a751ee",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.64,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.05660377358490566,
+    "audio_sha256": "627260f3dbbfdd703b4e55f82a2eba350a8174a33e7a3056bae02e8965fdc0bc",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 6.5,
+      "end_s": 23.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "f565a9337de19cc774a5eea0d71960d22cc81dd30c752591dc5ded478ea3634b",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.6,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.15555555555555556,
+    "audio_sha256": "94b8866138a9029cef42bc3d96e1ea4cad8d7e873823001270b4e918cd376c5e",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.25,
+      "end_s": 23.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "1cb679a3c1416be3ef7b1283240fed71f5863d485ba1109a52469f8a67dcab0a",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 16.76,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 1.0,
+    "audio_sha256": "d0476a2b46f2404cb24216c4e96218d6585ad54a255c66ceceb0d2fd8f070727",
+    "method": "original",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.5,
+      "end_s": 24.0,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.0392156862745098,
+    "audio_sha256": "ac8aefdb3939803f1787f17c4ef07f370b4630777204b456918ae2c663aae797",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 17.7,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.13725490196078433,
+    "audio_sha256": "9088f2f4a4d4638d0bceb8cff6e7115b60066735acec3e97a912e86dd2ba394e",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 6.75,
+      "end_s": 24.0,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.0392156862745098,
+    "audio_sha256": "c27c681d094d28da3557da34be7c05807b501ca768cbf8f1e0661860f2972cfd",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 21.02,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.11764705882352941,
+    "audio_sha256": "4884943c589e47f971d249098c9538f451a2d1b0142a83b4520ae7be46f55446",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 6.0,
+      "end_s": 21.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.017857142857142856,
+    "audio_sha256": "410be1078c1616aafc02c71402587480c296a7eb4234881734b26fd6f6f8b33a",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.02,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.125,
+    "audio_sha256": "2cfd303f69c41d2935184bddc1fc6449906cada6ea7c6cc0ec96bfdeaa996fef",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.0,
+      "end_s": 25.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.03571428571428571,
+    "audio_sha256": "2bde7765d7414d6d1f47043d78883a4415b630c6ba92c2bb87cb4e0b4de43156",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.78,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.25,
+    "audio_sha256": "e8132e2d1993f92e90ee4159e24353d02fc4ff1e77d6af3ec7d94093329e9cf7",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 15.0,
+      "end_s": 29.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.018867924528301886,
+    "audio_sha256": "35e3ac986e74f1f2389bc6ea523503b254aef51fffc15c5a2155381952dd116a",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 20.26,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.03773584905660377,
+    "audio_sha256": "9d587ba6668cd6bb8bf7aa460b6f917ec3d1509d0dc2559b4890c07c1fa13f1f",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.25,
+      "end_s": 24.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "c4f7e6aa64091eace6bff4c8fb5cb09a6a1cc382fee8075566243fe51f49b941",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 19.94,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.05660377358490566,
+    "audio_sha256": "85eb69b3f1b34824b2cce307620d8e9f8524547840442a682fa2615d71f928eb",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 6.5,
+      "end_s": 24.0,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "46809356df865956dfefdeaa7b45a03d139b1b674b706b029dbd09547d55d5bb",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 17.34,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.15555555555555556,
+    "audio_sha256": "cb3717feea1b36a847a7150396fc1d4c57b8cf232ee1148365f2a83a2ce46515",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.25,
+      "end_s": 23.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "e4ff0d33d031e1584300f377ddbd62c0977da5ff0267c7ce1fd523c2a0d24ec2",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.48,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.06666666666666667,
+    "audio_sha256": "1390ee53d9e698175cf26cc4e43f2dbd862c57966a117e471c29235105c24949",
+    "method": "linear",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "2576c53f2f4ea3cd296f627507630fb3580f32228b7430a3dd27e1d34dc9e334",
+    "scope": {
+      "start_s": 7.5,
+      "end_s": 22.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.0392156862745098,
+    "audio_sha256": "d78cc6ab7d8c5e5f62a8fcc1d50150a65215aa0fd35b9813a6f02f459b17169b",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.4,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.11764705882352941,
+    "audio_sha256": "601e6ca004ba4a602be16ef35fd5b05b32afe14d4616cfd18ed65824e3543b9f",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 6.75,
+      "end_s": 24.5,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.0392156862745098,
+    "audio_sha256": "4b65a382a7ea30743a0b73d28b8d23f0bfc89fe77445584152cd520088ce8ade",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 20.24,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_266_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_266",
+    "status": "transcribed",
+    "wer": 0.1568627450980392,
+    "audio_sha256": "4930219e0f9e0b5ab9910daeb192d82aff6da23071a4a97b93a6b5b68f5e0eea",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 6.0,
+      "end_s": 21.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.017857142857142856,
+    "audio_sha256": "7e3dd574c0b79910164529cdc968552ea3cbe8b016082a0b059de3d7e490f09c",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 19.24,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.10714285714285714,
+    "audio_sha256": "c21e5ea85204ca2fc3c6535be6d6439a237f2c8bd6bd562b6953996169698e38",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 7.0,
+      "end_s": 25.0,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.03571428571428571,
+    "audio_sha256": "87dd136bf69d5d10cb35835a3bed58dbb83ea217eb17b7fc6cc34d066b636a21",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 18.16,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_158_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_158",
+    "status": "transcribed",
+    "wer": 0.26785714285714285,
+    "audio_sha256": "55c331c2a7c7ffb3cf3d53c631555de3dd7a4e6c5fada8b075751f190e888fc6",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 14.5,
+      "end_s": 27.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.018867924528301886,
+    "audio_sha256": "1847324ce071fbb95761f70ec72a63914f79a70840062b9a2cfb797c398209f2",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 19.56,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.660377358490566,
+    "audio_sha256": "cf6ae5b54f9749fe29551f312ebb2c479946450ae959338cf0de56102dfb64e0",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 7.25,
+      "end_s": 24.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.018867924528301886,
+    "audio_sha256": "62180004ef7083a8021a1c2be3d5b597cb9533f8f4a9163df89e62436be9c799",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 17.94,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_054_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_054",
+    "status": "transcribed",
+    "wer": 0.05660377358490566,
+    "audio_sha256": "5bb17033abea7fc0a297d018934d3b87142041c48ccf6844cd8bc2fea5d801e7",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 6.5,
+      "end_s": 22.75,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_read_en",
+    "condition": "read_en",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "ffb7d02712c68f261b2b96ee46f5ed2e5e4f2ecdc64d87c8ea764a112a68c2b3",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 17.22,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_read_cs",
+    "condition": "read_cs",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.13333333333333333,
+    "audio_sha256": "3f726d80a58812f7e318dd6e2cf707e13ea9cd4f0508e7e1df5d24c0e25ba107",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 7.25,
+      "end_s": 23.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_respond_zh_en",
+    "condition": "respond_zh_en",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 0.0,
+    "audio_sha256": "a5afc4c923186f4fc264d673c1c9ca327f8e4eba042159b7f1dc91079e91894e",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 0.0,
+      "end_s": 17.94,
+      "scope": "whole_independently_waveform_verified_English"
+    }
+  },
+  {
+    "source_id": "natural_v6_288_train_246_respond_zh_cs",
+    "condition": "respond_zh_cs",
+    "content_group": "natural_v6_288_train_246",
+    "status": "transcribed",
+    "wer": 1.0,
+    "audio_sha256": "d19614db0a36200420704228ab5b304117bf04b8224ea2771d46e974e3717f8a",
+    "method": "fixed",
+    "source_file": "CONTENT_ASR_QA.json",
+    "source_sha256": "deadbfac01b8ab38329d33d0b7725b01a1407aecdb346e77179c294325739c0e",
+    "scope": {
+      "start_s": 7.5,
+      "end_s": 22.25,
+      "scope": "additional_trimmed_estimated_English_interior"
+    }
+  }
+]

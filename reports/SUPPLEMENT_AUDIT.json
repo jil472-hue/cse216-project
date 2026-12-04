@@ -1,0 +1,73 @@
+{
+  "job": "1674046",
+  "seed": 20261203,
+  "resamples": 10000,
+  "wer": {
+    "original": {
+      "n": 16,
+      "macro_mean": 0.15488995912830542
+    },
+    "fixed": {
+      "n": 16,
+      "macro_mean": 0.1668476824692141
+    },
+    "linear": {
+      "n": 16,
+      "macro_mean": 0.06858340820604972
+    }
+  },
+  "listener": {
+    "linear_accent": {
+      "mean_delta": -0.175,
+      "ci95": [
+        -0.5715178571428571,
+        0.15
+      ],
+      "less": 16,
+      "ties": 14,
+      "greater": 10,
+      "sign_p_non_independent": 0.32693958282470703,
+      "clusters": 12,
+      "pairs": 40
+    },
+    "linear_naturalness": {
+      "mean_delta": 0,
+      "ci95": [
+        -0.18421052631578946,
+        0.175
+      ],
+      "less": 13,
+      "ties": 13,
+      "greater": 14,
+      "sign_p_non_independent": 1,
+      "clusters": 12,
+      "pairs": 40
+    },
+    "fixed_accent": {
+      "mean_delta": -0.125,
+      "ci95": [
+        -0.5,
+        0.2631578947368421
+      ],
+      "less": 18,
+      "ties": 10,
+      "greater": 12,
+      "sign_p_non_independent": 0.361594608053565,
+      "clusters": 12,
+      "pairs": 40
+    },
+    "fixed_naturalness": {
+      "mean_delta": 0.25,
+      "ci95": [
+        -0.10526315789473684,
+        0.5434782608695652
+      ],
+      "less": 8,
+      "ties": 14,
+      "greater": 18,
+      "sign_p_non_independent": 0.07551869750022888,
+      "clusters": 12,
+      "pairs": 40
+    }
+  }
+}

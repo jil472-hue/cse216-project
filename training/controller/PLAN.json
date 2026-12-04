@@ -1,0 +1,53 @@
+{
+  "schema": "signed-unbounded-affine-audio-response-optimization-v1",
+  "user_authorization": "Find best steering coefficient; linear or encoder allowed; no coefficient minimum/maximum",
+  "preflight_job": "1606394",
+  "source_parent": "native96 matched GB10 experiment; parent final summary SHAaa19d543a65342da56e34cae3b8a706ed7de67838a62c301270cc966b3c22a16",
+  "policy": "alpha_t=intercept+slope*OOF_probe_past2s(t)",
+  "coefficient_domain": "R2; positive/negative permitted; no clipping or hard upper/lower limits",
+  "train_groups": [
+    "natural_v6_288_train_160",
+    "natural_v6_288_train_248",
+    "natural_v6_288_train_028",
+    "natural_v6_288_train_067",
+    "natural_v6_288_train_202",
+    "natural_v6_288_train_241",
+    "natural_v6_288_train_099",
+    "natural_v6_288_train_127"
+  ],
+  "validation_groups": [
+    "natural_v6_288_train_158",
+    "natural_v6_288_train_246",
+    "natural_v6_288_train_266",
+    "natural_v6_288_train_054"
+  ],
+  "split_rule": "hash gainoptv1|content_group; eligibility only technical availability, never score magnitude",
+  "train_cases_per_policy": 32,
+  "validation_cases": 16,
+  "max_new_training_policies": 6,
+  "max_new_generation_attempts": 208,
+  "optimizer": "unbounded Nelder-Mead, initial simplex [[0,0],[.05,0],[0,.25]], maxfev8 including two cached real-audio policies; step scales not bounds",
+  "objective": "mean(score-baseline_score + .25*max(WER-baseline_WER,0) + .10*abs(log(duration/baseline_duration)) + max(clipping-baseline_clipping,0)); missing/non-evaluable attempt loss1; all planned cases denominator",
+  "true_naturalness_not_observed": true,
+  "validation_policy": "Freeze training winner before evaluating its validation recordings; same-content all conditions/windows grouped; original and fixed validation results are cached development controls",
+  "validation_is_not_fresh_confirmation": true,
+  "sealed_final_confirmation_opened": false,
+  "no_direction_or_probe_fit": true,
+  "parent_direction_history_seeds_time_schedule_unchanged": true,
+  "best_is_budget_limited_not_global_optimum": true,
+  "source_hashes": {
+    "generate_arm_qa.py": "8975c79cd364615876f5b6574237e8cebfb53dd6394334ea908e5b145bd39050",
+    "optimize.py": "b716662be525ff0dd752be77ef39a64b54113789dd158962449c8d5e7759585f",
+    "asr_template.py": "714731b7d63d8a5cb18680f4d1f40b5160322ab22090254fd60bd405be2782f6",
+    "context_case_utils.py": "3792bf5322489ba1adfbab1305984b5d08dde8b91a9d785ab3a4d581500d71ea",
+    "lid_template.py": "68f983fd857bffcfe9775d1fd596cb6ac5938445b6f426e5a6d65387699ece69",
+    "talker_step_hooks.py": "abd7d84c4620d16dd69376212852fd5bb6f0f6e05761915cf0309f81900ed7a1",
+    "SIGNED_CONTROLLER_QA.json": "6d7b147f2f9455f891695307bff0d5203a72c8528e477b214ad1233d9ef06e59",
+    "compact_features.py": "b3c77989fa983850a9cda726085ac400588a6bf0b7bb6065878c2408cdcc33a8",
+    "continuous_controller.py": "4dd04debb56d05796b500bd3e690d76ceb14955a193c7592d485525826343dda",
+    "raw_capture.py": "b9170bd2c84f9405721820026cf34430fc1c4579e048d6e0b88373073b16b5e0",
+    "report_template.py": "0ef612c22ca93d230b85a91f7d36f38c80a217b8668e752fbe1999f0fd00c7bb"
+  },
+  "source_freeze_job": "1606396",
+  "reuse_baseline_scores_and_ASR_no_reinference": true
+}

@@ -1,0 +1,23 @@
+{
+  "schema": "accentcl-expand1152-original-recipe-fit-plan-v1",
+  "status": "PREDECLARED_PENDING_COMPLETED_HASH_BOUND_NEW_DATA",
+  "new_fits": 5,
+  "fit_goal": "Isolate benefit of additional1152 planned recordings; same original recipe, no tuning",
+  "base_rows": 4029,
+  "planned_extra_recordings": 1152,
+  "new_independent_contents": 288,
+  "actual_extra_rows": "eligibility determined by original LID/full2s+gap0.5+future6s, no score-based admission/refill",
+  "features": "same original L15 past2s100state mean",
+  "target": "same raw unconditioned7class AccentCL p(chinese)",
+  "loss": "original weighted squared-error ridge; no tail weighting,cap1",
+  "alpha": "8960*N_fold_train/N_originalA_fold_train, exact old first500 cohort flags; unchanged alpha/N rule",
+  "weights": "original TRAIN-only content/condition weights",
+  "validation": "five content-group folds; preserve all old1036content folds, append new288 prelabel-frozen FOLDS; no content/recording overlap",
+  "primary_evaluation": "fixed same old2010 group-held rows and same eight frozen controls/ten gates",
+  "paired_comparison": "expanded vs current4029 original models and predictions, paired-content bootstrap",
+  "secondary_evaluation": "same held new2019 development rows; additionalnew288foldheld results exploratory only",
+  "no_A_B_C_refits": true,
+  "fresh_confirmation": "not reserved or opened by this experiment; final freeze first",
+  "all_model_and_metric_compute": "SSRDE Slurm only",
+  "no_generation_resubmission_when_live": true
+}
