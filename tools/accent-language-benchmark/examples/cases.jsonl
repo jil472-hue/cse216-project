@@ -1,3 +1,3 @@
 {"id":"demo_en","split":"validation","language":"en","text":"When we compare these recordings, please listen carefully to the pronunciation of the English words and the rhythm of the complete sentence.","content_group":"demo_01","condition":"english_only","sealed":false}
-{"id":"demo_zh","split":"validation","language":"zh","text":"�Ƚ���Щ¼��ʱ������ϸ��Ӣ�ĵ��ʵķ������Լ��������ӵĽ��ࡣ","content_group":"demo_01","condition":"chinese_only","sealed":false}
-{"id":"demo_mixed","split":"validation","language":"mixed","text":"����������������⡣Please explain your answer with a simple example so that everyone can understand the main idea and compare the results.","content_group":"demo_02","condition":"zh_to_en_in_one_output","sealed":false}
+{"id":"demo_zh","split":"validation","language":"zh","text":"比较这些录音时，请仔细听英文单词的发音，以及整个句子的节奏。","content_group":"demo_01","condition":"chinese_only","sealed":false}
+{"id":"demo_mixed","split":"validation","language":"mixed","text":"我们先讨论这个问题。Please explain your answer with a simple example so that everyone can understand the main idea and compare the results.","content_group":"demo_02","condition":"zh_to_en_in_one_output","sealed":false}

@@ -21,7 +21,7 @@ No participant audio, free-text comments, model weights, school login files or p
 
 The two-listener pilot has mean accent ratings Original **2.450**, Fixed **2.325**, Linear **2.275** (lower means less perceived Chinese accent). Naturalness means are **5.35**, **5.60**, **5.35**, respectively. These selected diagnostic examples do not establish reliable Linear superiority. AccentCL/human average rank correlation is about **.13**, and between-listener accent agreement about **.07**.
 
-The answer to ��which detector aligns most with AccentCL?�� depends on the measure:
+The answer to “which detector aligns most with AccentCL?” depends on the measure:
 
 | Measure and scope | MMS/ylacombe | Vox-Profile WavLM | dima806 |
 |---|---:|---:|---:|
@@ -46,7 +46,7 @@ Change partition/account only to the runner's actual cluster configuration. The 
 
 ## Data dictionary
 
-- `human_ratings.csv`: participant pseudonym, item, anonymous clip label, decoded method, source/content identifiers, 1�C7 accent strength, 1�C7 naturalness, archived AccentCL score.
+- `human_ratings.csv`: participant pseudonym, item, anonymous clip label, decoded method, source/content identifiers, 1–7 accent strength, 1–7 naturalness, archived AccentCL score.
 - `generated_clip_manifest.json`: 48 window identities, method (`affine` is the historical Linear policy), condition, content group, waveform SHA and interval metadata.
 - `*_48_scores.json`: original class distributions, status and audio SHA. Different label inventories remain intact.
 - `detector_pairs.csv`: every archived scope's planned pair, its two detector values/delta and higher member; unavailable rows remain present.

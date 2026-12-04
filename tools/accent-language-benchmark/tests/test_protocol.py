@@ -12,7 +12,7 @@ from corpus import normalize
 class ProtocolTests(unittest.TestCase):
     def test_native_and_unsupported_language_are_distinct(self):
         reg=load(ROOT/'registry.json')['tts']
-        zh={'split':'validation','language':'zh','text':'����������ӡ�'}
+        zh={'split':'validation','language':'zh','text':'请听这个例子。'}
         en={'split':'validation','language':'en','text':'Please listen to this example.'}
         self.assertIsNone(allowed_case(zh,reg['vits_zh']))
         self.assertIsNone(allowed_case(en,reg['vits_en']))
@@ -23,7 +23,7 @@ class ProtocolTests(unittest.TestCase):
         for row in [{'split':'test'},{'split':'validation','sealed':True}]:
             self.assertEqual(allowed_case({**row,'language':'en','text':'Hello'},spec),'held_split')
     def test_mixed_label_is_not_intrasentential_truth(self):
-        row=normalize({'text':'�Ƚ��͡�Then explain.','language':'mixed'},'train',0)
+        row=normalize({'text':'先解释。Then explain.','language':'mixed'},'train',0)
         self.assertEqual(row['switch_type'],'mixed_boundary_unverified')
     def test_prompt_or_script_is_not_verified_english(self):
         with self.assertRaisesRegex(ValueError,'review'):
