@@ -12,6 +12,12 @@ The actual loss is change in AccentCL Chinese-class probability + .25 times posi
 
 `reports/SUPPLEMENT_AUDIT.json` was computed in SSRDE CPU Slurm job 1674046, not on the local machine. To reproduce its statistics, stage `analysis/supplement_audit.py`, `data/human_ratings.csv` and `data/validation_wer.json` together in a new cluster directory, then run that script in a Slurm CPU allocation. This audit only reads archived metadata; it does not regenerate or rescore speech.
 
-The exact listener instructions, listener background, compensation and approximate session duration are now recorded in the current paper. A newly prepared, **unsigned post-pilot information/consent form** is included in its appendix. It is not evidence of pre-study consent, and no participant signature or confirmation is asserted. Actual session/confirmation dates and any prior consent record must be verified by the authors; do not backdate. Signed forms must stay private.
+## Listening-study documentation
+
+The current paper records the listener instructions, listener background, compensation and approximate session duration.
+
+The current paper includes an appendix titled **Online Implied Consent Form**, adapted from the BiC Lab/LHQ template for this CSE216 listening study. It is an **uncompleted form prepared after the pilot**, not a contemporaneous consent record. It distinguishes a new listening session from present permission for continued use of previously supplied ratings, including the already-public de-identified numeric supplement. No participant choice, signature, verbal/electronic confirmation or confirmation date is asserted. Original session dates and any prior consent documentation remain unverified. The adaptation does not inherit the source template's research approval or study number.
+
+The form is maintained in the [current Overleaf paper](https://www.overleaf.com/project/6b1362f3bb41962368419c79). Any actual participant decision must be recorded on its actual date and kept separately from this public repository. The appendix does not establish pre-pilot consent or guarantee that course documentation requirements have been met.
 
 Canvas explicitly requires a consent-form appendix when data were collected from people (including pilot participants), AI chat logs as PDFs when AI was used, and a repository plus demo video when an artifact was built. These are course requirements, not requirements introduced by this README. The demo and full chat-log PDFs are not included in this public code package; they belong in the separate course Supplementary Materials submission. See [course requirements and current status](../COURSE_SUBMISSION.md). This README does not claim those items have been submitted.
