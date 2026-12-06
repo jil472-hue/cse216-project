@@ -4,7 +4,7 @@ Verified directly against [Canvas: Finals Week | Final Report](https://canvas.uc
 
 | Item | Canvas wording and location | Current package status |
 |---|---|---|
-| Consent form | Required Sections: “Appendix (if applicable): survey/interview questions, consent form, and qualitative codebook (if you did qualitative analysis).” Paper Types adds: “If your project involved people, the appendix requirements apply, whatever your paper type,” explicitly including pilot participants. | Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is a blank template for future listening sessions, not a copy of the signed pilot forms. Course staff determine whether the documentation satisfies the requirement. |
+| Consent form | Required Sections: “Appendix (if applicable): survey/interview questions, consent form, and qualitative codebook (if you did qualitative analysis).” Paper Types adds: “If your project involved people, the appendix requirements apply, whatever your paper type,” explicitly including pilot participants. | Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is the blank version of the consent form used in the pilot; it does not include the signed participant copies. Course staff determine whether the documentation satisfies the requirement. |
 | Consent deduction | Deductions: “Missing consent form in appendix (if applicable)” — “−15”. | This is the published deduction rule, not a notice that 15 points have already been deducted. It does not exempt internal team-member ratings. |
 | AI Use Statement | Required for every paper; missing statement has a −15 deduction. Must identify tools, uses, affected work and review/verification. | Included in the paper; each author must review and approve the final disclosure. |
 | AI logs | Submission 2: “Documentation of AI use, submitted as chat logs in PDF format. Links to chat logs will not be accepted; we will not click them.” Logs should match the statement. | Full chat-log PDFs are not included in this public repository; supply them separately through the course Supplementary Materials submission. Never claim they were submitted merely because a statement exists. |
@@ -16,6 +16,6 @@ Keep identified signed consent records private. Do not upload signatures, contac
 
 ## Consent appendix: current documentation
 
-Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is a blank template for future listening sessions, not a copy of the signed pilot forms.
+Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is the blank version of the consent form used in the pilot; it does not include the signed participant copies.
 
 The template is maintained with the [current paper in Overleaf](https://www.overleaf.com/project/6b1362f3bb41962368419c79). Signed participant records are kept private and are not included in this repository.

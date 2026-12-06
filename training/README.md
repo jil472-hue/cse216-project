@@ -16,7 +16,7 @@ The actual loss is change in AccentCL Chinese-class probability + .25 times posi
 
 The current paper records the listener instructions, listener background, compensation and approximate session duration.
 
-Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is a blank template for future listening sessions, not a copy of the signed pilot forms.
+Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is the blank version of the consent form used in the pilot; it does not include the signed participant copies.
 
 The template is maintained in the [current Overleaf paper](https://www.overleaf.com/project/6b1362f3bb41962368419c79). Signed participant records are kept private and are not included in this repository.
 
