@@ -16,8 +16,10 @@ The actual loss is change in AccentCL Chinese-class probability + .25 times posi
 
 The current paper records the listener instructions, listener background, compensation and approximate session duration.
 
-Section 4.3 of the paper reports that both pilot listeners signed a consent form. Appendix D, **Participant Information and Consent Template**, is the blank version of the consent form used in the pilot; it does not include the signed participant copies.
+Section 4.3 of the paper reports that both pilot listeners signed the consent form on November 14, 2026, before the rating session. Appendix D, **Participant Information and Consent Form**, is the blank version of the consent form used in the pilot; it does not include the signed participant copies.
 
-The template is maintained in the [current Overleaf paper](https://www.overleaf.com/project/6b1362f3bb41962368419c79). Signed participant records are kept private and are not included in this repository.
+The blank form is maintained in the [current Overleaf paper](https://www.overleaf.com/project/6b1362f3bb41962368419c79). Signed participant records are kept private and are not included in this repository.
 
-Canvas explicitly requires a consent-form appendix when data were collected from people (including pilot participants), AI chat logs as PDFs when AI was used, and a repository plus demo video when an artifact was built. These are course requirements, not requirements introduced by this README. The demo and full chat-log PDFs are not included in this public code package; they belong in the separate course Supplementary Materials submission. See [course requirements and current status](../COURSE_SUBMISSION.md). This README does not claim those items have been submitted.
+Canvas explicitly requires a consent-form appendix when data were collected from people (including pilot participants), AI chat logs as PDFs when AI was used, and a repository plus demo video when an artifact was built. These are course requirements, not requirements introduced by this README. No demo video is included: the software is an offline generation-and-scoring pipeline with no interactive interface or user feedback, as explained in Appendix B of the paper and in [COURSE_SUBMISSION.md](../COURSE_SUBMISSION.md). This is the authors' reading of the requirement, not a ruling by course staff.
+
+Two chat-log PDFs are available in [ai-use/](../ai-use/). Submit the complete set separately as PDFs via Canvas Supplementary Materials; the public copies do not replace that submission.
